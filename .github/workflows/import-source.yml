@@ -1,0 +1,52 @@
+name: Import reviewed source from a release draft
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Draft release tag (v1.2.3)
+        required: true
+        type: string
+      sha256:
+        description: SHA-256 of the local Rixu-source.bundle
+        required: true
+        type: string
+
+permissions:
+  contents: write
+concurrency: rixu-source-import
+jobs:
+  import:
+    if: github.ref == 'refs/heads/main' && github.actor == github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ inputs.tag }}
+      EXPECTED: ${{ inputs.sha256 }}
+    steps:
+      - name: Verify the draft and import a single fast-forward commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          [[ "$EXPECTED" =~ ^[0-9a-f]{64}$ ]]
+          api="repos/$GITHUB_REPOSITORY"
+          draft=$(gh api "$api/releases?per_page=100" | jq -er --arg tag "$TAG" '[.[]|select(.draft and .tag_name==$tag)]|select(length==1)|.[0].id')
+          asset=$(gh api "$api/releases/$draft/assets" | jq -er '[.[]|select(.name=="Rixu-source.bundle" and .state=="uploaded")]|select(length==1)|.[0].id')
+          file="$RUNNER_TEMP/source.bundle"
+          gh api "$api/releases/assets/$asset" -H 'Accept: application/octet-stream' > "$file"
+          echo "$EXPECTED  $file" | sha256sum -c -
+          gh auth setup-git
+          git clone --no-checkout --single-branch -b main "https://github.com/$GITHUB_REPOSITORY.git" src
+          cd src
+          git bundle verify "$file"
+          git -c fetch.fsckObjects=true fetch --no-tags "$file" refs/heads/main
+          tip=$(git rev-parse FETCH_HEAD)
+          base=$(git rev-parse origin/main)
+          [[ "$base" == "$GITHUB_SHA" ]]
+          [[ "$(git show -s --format=%P "$tip")" == "$base" ]]
+          git diff --quiet "$base" "$tip" -- .github
+          git show "$tip:app/build.gradle" | grep -F "versionName \"${TAG#v}\""
+          git cat-file -e "$tip:LICENSE.md"
+          git push origin "$tip:refs/heads/main"
+          echo "Imported $tip. Check the source before publishing $TAG." >> "$GITHUB_STEP_SUMMARY"
