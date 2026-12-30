@@ -1,0 +1,110 @@
+# 第一次联系招聘方|候选人/招聘顾问|简短介绍背景，问清团队正在寻找怎样的人。
+I saw your post about the operations role.|我看到了你发的运营岗招聘信息。|role 在求职场景中指岗位
+Thanks for reaching out. What caught your eye?|谢谢你联系我。哪一点吸引了你？|catch your eye 引起注意
+The chance to work directly with product teams.|能直接跟产品团队一起工作。
+Have you worked on a product launch before?|你以前参与过产品上线吗？|work on 参与某项工作
+I helped launch a new service for online shoppers.|我参与过一项面向网购顾客的新服务上线。
+What did your team change for customers?|你们团队给顾客带来了什么变化？
+We made it easier to compare delivery options.|我们让顾客更容易比较不同配送方式。|delivery options 配送方式
+That's close to what we do here.|这和我们这边的工作挺接近。
+Would it help if I sent a short project summary?|我发一份简短的项目介绍会有帮助吗？|Would it help if... 礼貌地提议
+Yes, please include a link to your portfolio.|可以，请附上作品集链接。|portfolio 作品集
+# 对齐岗位级别|招聘顾问/候选人|询问职级、决策空间和带人职责。
+What kind of role are you looking for next?|你下一份工作想做什么？
+I'd like to lead a project from start to finish.|我想从头到尾负责一个项目。|from start to finish 从头到尾
+Would you also like to manage a team?|你也希望承担团队管理工作吗？
+I'd rather focus on delivery for now.|现阶段我更想专注于项目交付。|for now 现阶段
+Our senior specialists don't have direct reports.|我们的高级专员不用直接管理下属。|direct reports 直接向自己汇报的人
+How much say do they have in setting priorities?|他们在排优先级时有多大发言权？|have a say in 有发言权
+They help decide which questions we tackle first.|他们会一起决定先解决哪些问题。
+That sounds like the kind of responsibility I want.|这听起来正是我希望承担的职责。
+Would you consider mentoring a junior colleague?|你愿意带一位资历较浅的同事吗？|mentor 在这里用作动词，指指导新人。
+Absolutely. I enjoy helping new people get started.|当然，我很喜欢帮助刚来的同事上手。
+# 讲清简历上的一段空档|面试官/候选人|用几句话回应经历间隔，把话题自然带回现在的能力。
+Could you walk me through the last year on your resume?|能跟我讲讲你简历上最近一年的经历吗？|walk someone through 逐步讲解
+I took a few months off to finish my degree.|我休息了几个月，把学位读完。|take time off 暂停工作一段时间
+What was your final project about?|你的毕业项目做了什么？
+I built an online store for a local business.|我给本地一家商户搭建了网店。
+Did you work with anyone outside the university?|你和校外的人合作过吗？
+Yes, the owner taught me how they handle returns.|合作过，店主教了我他们怎么处理退货。|handle returns 处理退货
+How did you keep your skills up to date?|你是怎样保持专业技能不过时的？
+I kept the site running and made changes every week.|我一直维护着网站，每周都会做些调整。
+Are you ready to return to a full-time role?|你准备好回到全职岗位了吗？
+Yes, and I can start early next month.|准备好了，我下月初就可以到岗。
+# 用实例谈分歧|面试官/候选人|讲述一次对结果有分歧的经历，说明如何验证。
+Tell me about a time you challenged a recommendation.|讲讲你曾经质疑一项建议的经历。|challenge 质疑某个观点
+A colleague wanted to remove our product comparison page.|一位同事想删掉产品对比页。
+What made you question that decision?|你为什么会质疑这个决定？
+Very few people opened it, but those who did stayed longer.|点开的人很少，但点开后停留得更久。
+How did you bring that up?|你是怎么提起这件事的？|bring up 提出话题
+I asked if we could test a clearer link first.|我问能不能先试试把入口做得更清楚。
+Was your colleague open to the idea?|那位同事愿意考虑这个想法吗？|be open to 愿意考虑
+Yes, we agreed to run a short test.|愿意，我们同意做一次短期测试。
+What did you learn from it?|你们从测试中发现了什么？
+People used the page more once they could find it.|入口好找了，使用这个页面的人就多了。
+# 回答一次失败|面试官/候选人|承认失误，交代补救方式和后来的改变。
+Can you give me an example of a missed deadline?|能举个没能按时交付的例子吗？|miss a deadline 错过截止时间
+I once promised a report before checking the translation schedule.|我有一次没核对翻译排期就答应了交报告的时间。
+When did you realize you were behind?|你什么时候发现进度落后了？|be behind 进度落后
+The translator flagged a delay two days before delivery.|交付前两天，译员提醒我可能会延期。|flag 提醒注意
+What did you tell the client?|你是怎么跟客户说的？
+I called them and took responsibility for the delay.|我打电话给他们，主动承担了延期责任。
+Were you able to deliver anything on time?|有什么是你按时交付的吗？
+I sent the main findings first and the full report on Monday.|我先交了主要发现，周一再发完整报告。
+What would you do differently today?|换作现在你会怎么做？
+I'd confirm every handoff before committing to a date.|我会先和各方确认交接，再承诺日期。|commit to a date 承诺某个日期
+# 限时案例题先澄清目标|面试官/候选人|遇到开放式案例时，先弄清目标、时间和可用资源。
+Imagine our new customers rarely come back.|假设新顾客很少再次光顾。
+May I ask a few questions before I suggest a plan?|提方案前，我能先问几个问题吗？
+Of course. Where would you start?|当然。你会从哪里开始？
+How are we defining a returning customer?|我们怎么定义回头客？|how are we defining 先确认双方口径
+Someone who places a second order within a month.|一个月内再次下单的人。
+Do we know when the drop started?|我们知道从什么时候开始下滑的吗？
+It started right after we changed the checkout process.|我们调整结账流程后不久就开始了。
+I'd compare orders before and after that change.|我会比较调整前后的订单。
+What else would you look at?|你还会看什么？
+I'd check whether the mix of new customers changed too.|我还会看看新顾客的构成是否也变了。|customer mix 客户构成
+# 反问岗位成功标准|候选人/用人经理|用具体问题了解团队对新人的期待。
+What would a strong first month look like in this role?|这个岗位入职首月做到什么程度算表现好？|What would ... look like 询问具体标准
+You'd know our customers and have met the main partners.|你需要了解客户，见过主要合作方。
+Would I be taking over an existing project?|我会接手一个已有项目吗？|take over 接手
+Yes, a project to improve our delivery service.|会的，是一个改进配送服务的项目。
+What's the first decision we need to make?|我们首先得做哪个决定？|make a decision 作决定
+We're deciding whether to change the delivery promise.|我们正在考虑是否调整承诺的送达时间。
+Who would review the proposal with me?|谁会和我一起审阅方案？
+Our product lead and the operations manager would join you.|产品负责人和运营经理都会参与。
+How soon would they need a recommendation?|他们需要多快拿到建议？
+Ideally, before the next planning meeting in June.|最好赶在六月的下一次规划会前。
+# 接到口头录用通知|招聘顾问/候选人|对机会表达兴趣，给自己留出审阅时间。
+We'd like to offer you the position.|我们想正式邀请你加入这个岗位。
+That's wonderful news. Thank you for calling.|这真是个好消息。谢谢你打电话来。
+I'll send the full offer this afternoon.|我今天下午会把完整录用通知发给你。
+Could you include a breakdown of the benefits?|能附上福利明细吗？|breakdown 分项说明
+Certainly. Is there anything else you'd like to see?|当然。你还想了解什么？
+I'd like to see how the annual bonus is calculated.|我想了解年终奖是怎么计算的。
+I'll attach the policy and a sample calculation.|我会附上相关政策和一份计算示例。
+When would you need my final answer?|最晚什么时候需要我给出最终答复？
+Could you get back to me by next Wednesday?|你能在下周三之前回复我吗？|get back to someone 给某人回复
+That gives me enough time to review everything.|这样我有足够时间仔细看完所有内容。
+# 商谈起薪与调整时间|候选人/招聘顾问|礼貌询问薪酬弹性和下一次评估节点。
+I'm excited about the team and the work.|我很期待加入团队，开展这份工作。
+I'm glad to hear that. How does the offer look?|很高兴听你这么说。你觉得录用条件怎么样？
+Is there any room to adjust the base salary?|基本工资还有调整空间吗？|room to adjust 调整余地
+What range did you have in mind?|你期望的区间是多少？|have in mind 心里考虑的是
+I was hoping for something closer to the top of the range.|我希望能接近这个薪酬区间的上限。
+Could you share what you're basing that on?|能说说你的依据吗？
+The role includes training staff in two regions.|这个岗位还要负责两个地区的员工培训。
+Let me check the budget with the hiring manager.|我和用人经理核实一下预算。
+Could we also discuss when my pay would be reviewed?|也可以谈一下什么时候会评估我的薪酬吗？
+Yes, I'll confirm the review cycle in writing.|可以，我会把评估周期书面确认给你。|in writing 以书面形式
+# 请前同事做推荐人|候选人/前同事|先征求许可，再发送职位信息。
+Would you be comfortable being a reference for me?|你愿意做我的求职推荐人吗？|Would you be comfortable... 给对方婉拒的空间
+I'd be happy to. What are you applying for?|当然愿意。你在申请什么职位？
+It's a customer service role at a travel company.|是一家旅行公司的客户服务岗。|customer service 客户服务
+Which project should I be ready to talk about?|我可以准备讲哪个项目？
+Our welcome program for new guests would be a good example.|我们为新客人准备的欢迎活动就是个好例子。
+Will they contact me by phone or email?|他们会打电话还是发邮件联系我？
+They usually send a few questions by email.|他们通常会通过邮件发来几个问题。
+Please send me the job description when you can.|你方便的时候请把职位说明发给我。
+I'll send it along with a copy of my resume.|我会把它和我的简历一起发过去。
+Good luck with the final round on Friday.|祝你周五的终面顺利。

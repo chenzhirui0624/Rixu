@@ -1,0 +1,110 @@
+# 邮件主题写到点上|新人/同事|给忙碌的收件人清楚说明需要什么决定。
+Does this subject line tell you what I need?|这个邮件主题能让你看出我的诉求吗？|subject line 邮件主题
+I can see the topic, but not the request.|我能看出主题，但看不出你要我做什么。
+Should I put the approval request first?|我要把审批请求放在最前面吗？
+Yes, and add the date you need a reply.|对，再写上你需要回复的日期。
+Would Friday be too soon for the finance team?|要财务团队周五前回复会不会太赶？
+Give them at least two full working days.|至少给他们留两个完整工作日。
+I'll ask for a decision by Monday morning.|我会请他们周一上午之前给出决定。
+Put the total cost in the opening sentence too.|第一句也要写清总费用。|opening sentence 开头第一句
+Should I attach the full budget?|要附上完整预算吗？
+Yes, name the file so they can find it later.|要，文件名起清楚，方便他们以后查找。
+# 发现发错附件|发件人/收件人|及时承认版本错误，说明旧版该如何处理。
+Please disregard the attachment in my last email.|请忽略我上一封邮件里的附件。|disregard 忽略，常用于书面更正
+Was there an issue with the file?|文件有什么问题吗？
+I attached an earlier draft by mistake.|我误发了一份早期草稿。|by mistake 误操作
+Have the figures changed since that draft?|那版之后数字有变动吗？
+Only the figures in the final column have changed.|只有最后一列的数据有变化。
+Do I need to update my presentation?|我的演示文稿需要更新吗？
+Yes, please replace the chart on the last slide.|需要，请换掉最后一页的图表。
+Could you send the corrected chart separately?|能单独发一下更正后的图表吗？
+It's attached here along with the revised report.|这封邮件附上了更正图表和修订报告。
+Thanks for catching that before the review.|谢谢你在评审前发现了这个问题。|catch an error 发现错误
+# 跟进尚未收到的回复|发件人/合作方|礼貌提醒并询问对方需要哪些信息。
+I'm following up on the proposal I shared last Tuesday.|我想跟进一下上周二发的提案。|follow up on 跟进
+Thanks for the reminder. We're still reviewing it.|谢谢提醒。我们还在审阅。
+Is there anything I can clarify in the meantime?|在此期间有什么地方需要我说明吗？
+We're unsure whether the price includes local travel.|我们不确定报价是否包含市内交通。
+Local travel is included, but flights are separate.|市内交通包含在内，机票另算。
+Could you add that to the written proposal?|能把这点写进书面提案吗？
+I'll send a revised copy before lunch.|我会在午饭前发一份修订稿。
+We'll need another day to go through the changes.|我们需要再用一天看这些改动。|go through 逐项查看
+Would it be reasonable to expect a reply on Friday?|我可以预计在周五收到回复吗？|委婉确认一个双方可接受的时间。
+Friday afternoon should work for us.|周五下午我们应该没问题。
+# 解释抄送范围|同事/发件人|让负责行动的人和只需知情的人各自明确角色。
+Who needs to be on this email?|这封邮件需要发给谁？
+The two store managers need to confirm the dates.|两位店长需要确认日期。
+Should we copy the regional director as well?|还要抄送大区总监吗？|copy ... on an email 抄送某人
+Yes, just to keep her informed.|要，只是让她了解情况。|keep someone informed 让某人知情
+What about the rest of the sales team?|销售团队的其他人呢？
+They only need the final schedule.|他们只需要最终日程。
+I'll leave them off this thread for now.|我暂时不把他们加进这个邮件串。|thread 同一主题的一串邮件
+Please make the request clear in the first paragraph.|请在第一段写清要对方做什么。
+I'll address the question to both managers by name.|我会点名请两位店长回答这个问题。
+That should prevent a long chain of replies.|这样应该能避免一长串的回复。
+# 跟海外同事改措辞|邮件作者/审阅人|在不模糊期限的情况下，把语气写得自然。
+Does this opening sound a bit too direct?|这个开头听上去是不是有点太直接了？
+It might, especially since you haven't met them yet.|有可能，尤其你还没和他们见过面。
+How could I soften the request?|我怎么把请求说得委婉一点？|soften a request 缓和请求的语气
+Start by explaining why you need the information.|先解释你为什么需要这些信息。
+Should I still mention the deadline?|那我还要提截止时间吗？
+Definitely. A clear deadline makes it easier to respond.|当然。期限明确，别人更容易安排回复。
+Could I offer to extend it if needed?|我可以说明有需要的话可以延期吗？
+Only if you actually have that flexibility.|只有在你确实有调整空间时才这样写。|flexibility 灵活调整的余地
+I'll offer a short call if they have questions.|我会说如果有疑问，可以简短通话。
+That sounds friendly without being vague.|这样既友好，又说得明白。|vague 含糊的
+# 发送会议纪要|记录人/主持人|区分已确认的决定与待讨论的提议。
+I've drafted the minutes from this morning's meeting.|今天上午的会议纪要我写好了。|minutes 在这里指会议记录。
+Did you include the proposed change to the budget?|你把预算调整提议写进去了吗？
+Yes, I listed it under decisions.|写了，我把它列在决定事项里。
+We discussed it, but we didn't approve it.|我们讨论过，但没有批准。
+I'll move it to the section on pending items.|我会把它移到待定事项一栏。|pending items 待定事项
+Please add a name next to each action item.|请在每项行动旁写上负责人的名字。
+Who agreed to check the vendor quotes?|谁答应去核对供应商报价的？
+I did. Put my name next to that one.|是我，那一项写我的名字。
+I'll circulate the notes for corrections this afternoon.|我下午把纪要发给大家核对。|circulate 分发给相关人员
+Ask everyone to flag any errors by tomorrow.|请大家最迟明天指出错误。
+# 交代休假期间的联系办法|同事/休假人|撰写自动回复并向接替人交代范围。
+Have you set up your out-of-office reply yet?|你设置好外出自动回复了吗？|out-of-office reply 离岗自动回复
+I'm writing it now. I'll be back next Thursday.|我正在写，下周四回来。
+Should urgent requests come to me while you're away?|你不在的时候紧急需求转给我吗？
+Only the ones related to the launch.|只有与上线相关的需要转给你。
+Who should handle questions about invoices?|发票方面的问题谁处理？
+I've asked finance to cover those.|我已经请财务接手了。|cover 临时代为处理
+Will you be checking messages at all?|你期间还会看消息吗？
+I won't have regular access to email.|我不方便经常查收邮件。
+Then make that clear in your reply.|那就在自动回复里把这点写清楚。
+I'll include the shared mailbox for anything else.|其他事项我会留下团队公共邮箱。|shared mailbox 共享邮箱
+# 澄清一句含糊的话|收件人/发件人|准确区分发出、送达和确认收到。
+Could I check what you meant by delivery on Friday?|我想确认一下你说的周五交货是什么意思。
+Of course. Which part is unclear?|当然，哪一部分不清楚？
+Do you mean you'll ship the order on Friday?|你的意思是周五发货吗？|ship an order 把订单货物发出
+No, we expect it to arrive at your office that day.|不是，我们预计当天就能送达你们办公室。
+Will someone need to sign for it?|需要有人签收吗？|sign for 签收
+Yes, the driver will ask for a signature.|需要，司机会请人签个字。
+I'll let reception know to expect the package.|我会告诉前台留意这个包裹。
+I'll send the tracking number as soon as I have it.|我拿到运单号就发给你。|tracking number 物流追踪号
+Could you confirm the delivery address in that email?|能在那封邮件里再确认收货地址吗？
+Yes, I'll include the building and floor number.|好，我会写明楼栋和楼层。
+# 请求更正署名|作者/项目协调人|说明具体贡献，请对方在发布前核对署名。
+I noticed my name is missing from the project summary.|我发现项目摘要里漏了我的名字。
+Thanks for letting me know. Which section did you write?|谢谢你提醒。你写的是哪一节？
+I drafted the introduction and checked all the links.|我起草了开头的介绍部分，也核查了所有链接。|introduction 介绍部分
+I can see your edits in the shared document.|我在共享文档里看到你的修改了。
+Could you add me to the list of contributors?|能把我加进贡献者名单吗？|contributor 贡献者
+Yes, I'll correct that before we publish.|可以，发布之前我会改正。
+Please use the same spelling as in my email signature.|请使用我邮件签名里的拼写。|email signature 邮件签名
+Would you like your department listed as well?|你希望也列出所在部门吗？
+Yes, please include the full department name.|希望，请写上部门全称。
+I'll send you a proof for a final check.|我会发一份校样给你最后核对。|proof 在出版语境中指校样。
+# 简化长邮件|编辑/作者|保留收件人要做的事，把推导留在附件中。
+What do you want the reader to do next?|你希望读者看完以后做什么？
+I need them to choose a supplier by Friday.|我需要他们周五前选定供应商。
+That request is buried near the end.|这个请求藏在快到结尾的地方了。|be buried in 被埋在大量文字中
+Should I cut the background down to one paragraph?|要把背景压缩成一段吗？|cut down to 缩短为
+One sentence might be enough here.|这里可能一句话就够了。
+How do I explain the difference between the quotes?|那我怎么解释两份报价的差异？
+Use a small table with the price and lead time.|用一张小表写清价格和交货周期。|lead time 从确认到交付所需的时间
+I'll move the detailed calculations to an attachment.|我把具体计算过程移到附件里。
+And put your recommendation right below the table.|再把你的建议放在表格正下方。
+Now the whole message fits on one screen.|现在整封邮件一屏就能看完了。

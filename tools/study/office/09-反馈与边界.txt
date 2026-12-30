@@ -1,0 +1,110 @@
+# 向主管要具体反馈|员工/主管|把笼统的建议落实到下一次汇报。
+You mentioned that my updates could be clearer.|你提到过我的进度汇报还可以再清楚些。
+Yes, especially when several projects are running at once.|是的，尤其是好几个项目同时推进的时候。
+Could you point to a specific example?|能举个具体的例子吗？|point to 指出
+Yesterday I couldn't tell which decision was urgent.|昨天我没听出哪个决定最紧急。
+Would it help if I led with the decision I need?|如果我开头先说需要拍板的事，会好些吗？|lead with 一上来先讲
+Yes, then give me just enough context to decide.|会，接下来只需要讲清判断所需的背景。
+Should I leave the full timeline in the attachment?|完整时间表我放在附件里好吗？
+That way I can refer to it later.|这样我之后能随时查阅。|refer to 查阅
+I'll try that format in my update on Friday.|周五汇报时我试试这个格式。
+Let's take a minute afterward to see how it went.|结束后我们花一分钟看看效果。
+# 拒绝临时加活|同事/经办人|说明现有安排并提供可行的帮助。
+Could you take over the client slides tonight?|今晚你能接手给客户看的那份幻灯片吗？|take over 接手
+I can't take on the whole deck tonight.|今晚我接不了一整套幻灯片。|deck 一套幻灯片
+Is there any part you could help with?|有没有哪部分你能搭把手？
+I have half an hour before my next call.|我下次通话之前有半个小时。
+Could you look at the opening slides in that time?|这段时间能帮我看一下开头几页吗？
+Yes, if you send them to me right away.|可以，你得现在就发给我。
+Would you prefer comments or direct edits?|你想留批注还是直接修改？
+I'll leave comments so you can choose what to change.|我会留批注，改哪些地方你自己定。
+That takes a lot off my plate.|那可帮我减轻了不少负担。|take something off my plate 帮我分担
+I'll message you when the comments are ready.|批注写好后我给你发消息。
+# 同事开会时总打断你|员工/搭档|私下表达感受并约定下次的做法。
+Can we talk about something from this morning's meeting?|我们能聊聊今天早会上发生的一件事吗？
+Of course. Was something bothering you?|当然，有什么让你不舒服吗？
+I lost my train of thought when you jumped in twice.|你两次插话时，我的思路被打断了。|lose my train of thought 思路中断
+I'm sorry. I thought you'd finished your point.|抱歉，我以为你那一点说完了。
+Sometimes I pause to find the right word.|有时我会停下来想想用哪个词合适。
+Would it help if I waited for you to invite questions?|等你请大家提问时我再说，会好些吗？
+Yes, or you could put a question in the chat.|会，或者你也可以把问题发到聊天框。|put a question in the chat 在聊天框里提问
+I'll do that during the next presentation.|下次展示时我就这么做。
+I'll also leave a clearer pause for discussion.|我也会更明确地留出讨论时间。
+Thanks for bringing it up with me directly.|谢谢你直接来跟我谈这件事。|bring up 提起
+# 给同事提修改意见|审阅人/起草人|先说清读者会卡在哪里，再提出改法。
+Your opening makes the purpose very clear.|你开头把目的交代得很清楚。
+Was there anywhere you got stuck?|有没有哪一处让你看不下去？|get stuck 卡住
+I had trouble following the steps on the second page.|第二页的步骤我有点跟不上。
+Are the steps in the wrong order?|是步骤顺序不对吗？
+The order is fine, but two steps are missing labels.|顺序没问题，不过有两个步骤没标名称。
+Would a screenshot make that easier to follow?|放张截图是不是更容易看懂？
+A short label under each button would do the trick.|给每个按钮配个简短说明就够了。|do the trick 解决问题
+I can add those before I share the guide.|我可以在发指南之前把说明加上。
+Could someone new try it without our help?|能否请个新手在没有帮助的情况下试一下？|without our help 不靠我们帮忙
+I'll ask the new intern to test it tomorrow.|我明天请新来的实习生试试。
+# 协商下班后联系规则|主管/员工|明确紧急情况和非紧急消息各走什么渠道。
+Did you see my message last night?|你昨晚看到我的消息了吗？
+I saw it when I logged in this morning.|我今天早上登录时才看到。
+I wasn't expecting an immediate answer.|我没指望你马上回复。|an immediate answer 即时答复
+That's good to know. Can we agree on a routine?|知道这一点就好，我们能约定个做法吗？
+What would work best for you after hours?|下班以后怎么联系你比较合适？|after hours 非工作时间
+For routine requests, I'll reply the next working day.|一般的请求我会在下一个工作日回复。
+And if something stops the service overnight?|要是半夜发生了导致服务中断的事呢？
+Please call the person on duty first.|请先给值班人员打电话。|on duty 值班
+I'll pin the duty schedule in our team chat.|我会把值班表置顶在工作群里。
+Then everyone will know who to contact.|这样大家就都知道该联系谁了。
+# 说明自己的贡献|员工/主管|在不否定他人工作的前提下补充自己的分工。
+Could we revisit the credits on the project summary?|能再看一下项目总结里的署名吗？|credits 参与人员及贡献说明
+Did we leave someone out?|我们漏了谁吗？
+The summary mentions the design team but leaves out my role.|总结里提到了设计组，却没写我的分工。
+Tell me which part you'd like me to add.|你希望我补上哪部分？
+I wrote the training guide and ran the launch sessions.|培训手册是我写的，上线培训也由我主持。|run a session 主持一场活动
+I remember you did the follow-up sessions too.|我记得后续几场也是你做的。
+Mia ran those, so she should get credit for them.|那几场是米娅做的，应该记她的功劳。|get credit for 因某事得到认可
+Thanks for clarifying who did what.|谢谢你说清楚大家各自做了什么。
+Could I see the revised paragraph before it goes out?|修改后的那一段能在发布前给我看看吗？
+Yes, I'll share the draft with both of you.|可以，我会把草稿发给你们两位。
+# 面对过于笼统的表扬|主管/员工|找出有效做法并确定继续练习的方向。
+You handled that customer call really well.|刚才那个客户电话你处理得很好。
+Thanks. What do you think worked best?|谢谢，你觉得最有效的是哪一点？
+You gave her time to finish before offering a solution.|你等她讲完才提出解决办法。|offer a solution 提出解决办法
+I tried to repeat her concern in my own words.|我试着用自己的话复述她的顾虑。|in my own words 用自己的话
+That helped us catch the misunderstanding about delivery.|这样我们才发现双方对交货有误解。
+Was there anything I could have done better?|有什么地方我还能做得更好吗？
+You could have confirmed the next step a bit earlier.|你可以稍早一点确认下一步怎么做。
+Do you mean before we discussed the refund?|你指在我们讨论退款之前吗？
+Exactly. It would have put her at ease.|对，那样能让她安心一些。|put someone at ease 让人放心
+I'll try that on my next support call.|下次接客服电话我会试试看。
+# 同事希望跳过审批|同事/经办人|守住流程要求，同时帮助对方争取时间。
+Could you send the contract out before the review?|能先把合同发出去再审核吗？
+I need written approval before I release it.|发出前我需要书面批准。|written approval 书面批准
+We're going to lose a day if we wait.|等下去我们会耽误一天。
+I understand the pressure. Let me check who's available.|我理解时间紧，我看看现在谁有空。
+Our usual reviewer is off today.|平时帮我们审核的人今天休假。
+There's a backup reviewer for urgent requests.|紧急申请有一位备用审核人。|backup reviewer 备用审核人
+Could you ask them to look at it this morning?|能请对方今天上午看一下吗？
+I can, provided the final draft is ready.|可以，前提是最终稿已经准备好。|provided 只要，前提是
+I'll upload the final draft in five minutes.|我五分钟内上传最终稿。
+Send me the link and I'll request a quick review.|把链接发给我，我来申请加急审核。
+# 争取学习机会|员工/经理|提出一项能落地的小范围职责调整。
+I'd like more practice presenting to clients.|我想多练习面向客户做演示。|practice doing something 练习做某事
+Which part would you feel comfortable leading?|你觉得自己有把握主讲哪部分？
+I could explain how we set up a new account.|我可以讲我们怎样开通新账户。
+That's a good place to start. What support would you need?|从这里开始挺好，你需要什么支持？
+Could I rehearse with you before the next demo?|下次演示前能和你排练一次吗？|rehearse 排练
+Let's set aside twenty minutes on Monday.|我们周一留出二十分钟。|set aside 留出
+Would you be willing to handle the pricing questions?|价格方面的问题能请你来回答吗？
+Yes, and I'll step in if we run short on time.|好，如果时间不够我也会接手。
+I'll prepare a short version just in case.|我会另备一份简短版，以防万一。
+After the demo, let's talk about what to try next.|演示结束后，咱们聊聊下一步可以尝试什么。
+# 化解文字语气引起的误会|同事/搭档|核实对方的意思，解释自己的感受。
+I wasn't sure how to read your last message.|我没太看懂你上一条消息的语气。|read 此处指理解语气
+Did it sound like I was upset?|听起来像是我生气了吗？
+A little, especially the part about starting over.|有一点，特别是提到要重来的那一段。
+I only meant we should restart the upload.|我的意思只是要重新上传。
+I thought you wanted me to rewrite the whole document.|我以为你想让我重写整份文件。
+I'm sorry I left that open to interpretation.|抱歉，是我说得不够明确。|open to interpretation 容易产生不同理解
+Thanks for clearing that up so quickly.|谢谢你这么快就把误会说开了。|clear up 澄清
+Next time I'll say exactly which step I mean.|下次我会说清楚具体指哪一步。
+I'll retry the upload from my side now.|我现在从我这边重新上传。
+Let me know if the same error comes up again.|如果又出现相同的错误，请告诉我。

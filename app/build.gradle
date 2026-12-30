@@ -1,0 +1,86 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+    id 'org.jetbrains.kotlin.plugin.compose'
+    id 'org.jetbrains.kotlin.plugin.serialization'
+    id 'com.google.devtools.ksp'
+}
+def keyDir = new File(System.getenv("RIXU_SIGNING_DIR") ?: (System.properties['user.home'] + '/Library/Application Support/RixuSigning'))
+def hasKey = new File(keyDir,'rixu.p12').exists() && new File(keyDir,'rixu.pass').exists()
+android {
+    namespace 'cn.rixu.daily'
+    compileSdk 36
+    defaultConfig {
+        applicationId "cn.rixu.daily"
+        minSdk 26
+        targetSdk 36
+        versionCode 10
+        versionName "1.4.0"
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        resourceConfigurations += ['zh','en']
+    }
+    signingConfigs {
+        if (hasKey) {
+            localRelease {
+                storeFile new File(keyDir,'rixu.p12')
+                storePassword new File(keyDir,'rixu.pass').text.trim()
+                keyAlias 'rixu'
+                keyPassword storePassword
+            }
+        }
+    }
+    buildTypes {
+        debug { applicationIdSuffix '.testbed' }
+        release {
+            minifyEnabled true
+            shrinkResources true
+            if (hasKey) signingConfig signingConfigs.localRelease
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    androidResources { noCompress += ["m4a","rxm","rxlex","rxs","rxv","rxi"] }
+    buildFeatures {compose true; buildConfig true; aidl true}
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions { jvmTarget = '17' }
+    packaging {resources {excludes += ["META-INF/AL2.0","META-INF/LGPL2.1","META-INF/LICENSE.md","META-INF/LICENSE-notice.md", "org/bouncycastle/pqc/crypto/picnic/*.properties", "org/bouncycastle/pqc/crypto/sike/*.properties"] }}
+    testOptions {animationsDisabled true}
+    sourceSets {
+        test.resources.srcDir 'src/workSamples'
+        androidTest.assets.srcDir 'src/workSamples'
+    }
+}
+apply from: 'fonts.gradle'
+ksp { arg("room.schemaLocation", "$projectDir/schemas") }
+dependencies {
+    def bom = platform('androidx.compose:compose-bom:2025.06.01')
+    implementation bom
+    androidTestImplementation bom
+    implementation "androidx.activity:activity-compose:1.10.1"
+    implementation "androidx.lifecycle:lifecycle-viewmodel-compose:2.9.1"
+    implementation "androidx.lifecycle:lifecycle-runtime-compose:2.9.1"
+    implementation "androidx.compose.ui:ui"
+    implementation "androidx.compose.foundation:foundation"
+    implementation "androidx.compose.material3:material3"
+    implementation "androidx.room:room-runtime:2.7.2"
+    ksp "androidx.room:room-compiler:2.7.2"
+    implementation "androidx.work:work-runtime-ktx:2.10.2"
+    // Only local, unencrypted PDF text. No image decoders, signature or PQC tools.
+    implementation "com.tom-roush:pdfbox-android:2.0.27.0"
+    implementation "androidx.documentfile:documentfile:1.1.0"
+    implementation "androidx.exifinterface:exifinterface:1.4.2"
+    implementation 'org.jetbrains.kotlinx:kotlinx-serialization-json:1.8.1'
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2'
+    implementation 'com.google.crypto.tink:tink-android:1.17.0'
+    implementation "com.squareup.okhttp3:okhttp:4.12.0"
+    testImplementation "com.squareup.okhttp3:mockwebserver:4.12.0"
+    testImplementation "com.squareup.okhttp3:okhttp-tls:4.12.0"
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.2.1'
+    androidTestImplementation 'androidx.test:runner:1.6.2'
+    androidTestImplementation 'org.jetbrains.kotlinx:kotlinx-coroutines-test:1.10.2'
+    androidTestImplementation "androidx.compose.ui:ui-test-junit4"
+    debugImplementation "androidx.compose.ui:ui-test-manifest"
+}

@@ -1,0 +1,110 @@
+# 从口头需求到交付物|项目经理/需求方|把一句模糊的整理要求变成清楚的输出标准。
+When you say a summary, what do you have in mind?|你说想要一份摘要，具体是怎样的？
+Something I can share with the leadership team.|希望是能给管理层看的内容。
+Would a single page be enough?|一页够吗？
+Yes, as long as it covers the main risks.|够，只要能覆盖主要风险就行。|as long as 只要
+Do you need the supporting data on that page?|支撑结论的数据也要在这一页上吗？
+Just include the key figures and link to the full table.|只放关键数字，再附上完整表格的链接。
+Should I recommend a course of action?|我还需要给出行动建议吗？|a course of action 行动方案
+Yes, give us two options and your preferred one.|需要，给我们两个选项，说明你更倾向哪个。
+I'll send an outline before I write the full version.|写完整稿之前我先发个提纲。
+That will help me check we're on the same page.|这样我就能确认我们理解一致了。|on the same page 理解一致
+# 估算工作量|工程师/项目经理|说明预估所依赖的条件，给意外情况留出时间。
+I can give you a rough estimate today.|我今天可以给一个粗略估计。|rough estimate 初步估算
+What do you need to make it more precise?|还需要什么才能估得更准？
+A sample file from each of the three suppliers.|三家供应商各提供一份样本文件。
+Assuming the formats match, how long would it take?|假设格式相同，需要多长时间？|assuming 假设
+About two days to build it and another day to test.|开发大概两天，再用一天测试。
+What if the formats are different?|格式不同的话呢？
+I'd allow an extra day for each additional format.|每多一种格式，我会多预留一天。
+I'll request the samples this morning.|我今天上午就去要样本。
+Please ask them to remove any customer details first.|请让他们先把顾客信息删掉。
+I'll add that to the request.|我会把这个要求写进去。
+# 说明阻碍进度的问题|项目专员/负责人|交代目前卡点、已经尝试过的事以及所需帮助。
+We're still waiting for access to the testing environment.|我们还在等测试环境的访问权限。|testing environment 测试环境
+Is that blocking all the work?|这会把所有工作都卡住吗？
+No, we've finished the parts we can test locally.|不会，可以在本地测试的部分已经做完了。
+When did you put in the access request?|你什么时候提交的权限申请？|put in a request 提交申请
+I submitted it on Monday and followed up yesterday.|周一提交的，昨天跟进过一次。
+Have they given you an expected date?|他们给预计时间了吗？
+Not yet. Could you help me find the right contact?|还没有。你能帮我找到相应的负责人吗？
+I'll check with the service desk after this call.|通话结束我会去问技术服务台。
+I'll prepare the test cases while we wait.|等回复的这段时间，我会准备测试用例。
+Please update the tracker if the date changes.|如果日期变动，请更新进度表。|tracker 跟进表或跟踪工具
+# 讨论新增范围|客户经理/项目负责人|对临时增加的需求列明时间和范围的取舍。
+The client wants a version for tablets as well.|客户还想要一版适用于平板电脑的。
+Was that part of the original agreement?|原先的约定里有这项吗？
+No, it came up during yesterday's demo.|没有，是昨天演示时提出来的。
+We can add it, but we'll need more time for testing.|可以加，不过需要更多测试时间。
+Can we keep the original launch date?|能维持原来的上线日期吗？
+Only if we release the tablet version separately.|除非我们单独发布平板版本。
+What would that mean for the support team?|那对支持团队会有什么影响？
+They'd need two sets of instructions for a few weeks.|有几周他们得同时准备两套操作说明。
+I'll check which option the client prefers.|我去确认一下客户偏好哪种方案。
+Please confirm the new scope in writing afterward.|之后请用书面形式确认新的工作范围。|in writing 用书面形式
+# 争取合理延期|负责人/业务方|尽早说明交付风险，以可先交的内容换取时间。
+I wanted to flag a risk to Friday's delivery.|我想先提醒一下，周五交付有风险。|flag a risk 提醒注意风险
+What's changed since our last update?|上次同步之后发生了什么变化？
+The supplier sent the wrong set of files.|供应商发错了一批文件。
+When can they send the correct ones?|他们什么时候可以发正确的文件？
+They've promised a replacement by tomorrow afternoon.|他们承诺明天下午之前补发。
+Could we still see the first section on Friday?|周五我们还能先看到第一部分吗？
+Yes, and I can deliver the remaining sections on Tuesday.|可以，其他部分我能在周二交付。|remaining 剩余的
+We'll need a clear note on what's still missing.|我们需要一份明确说明，写清还有哪些没交。
+I'll mark those sections in the draft.|我会在草稿里标出这些部分。
+That gives us enough to start the review.|这样我们就能先开始审阅了。
+# 验收前对齐标准|项目负责人/测试员|把快一点和稳定一点改成可检验的验收条件。
+How will we decide whether the new page is fast enough?|怎么判断新页面是不是足够快？
+Let's agree on a target before we start testing.|先定好目标再开始测试吧。
+Would two seconds be a reasonable target?|两秒是合理的目标吗？
+For the first screen, yes, under normal network conditions.|如果是正常网络下的首屏，可以。|under normal conditions 在正常条件下
+Should we measure the average load time?|要测平均加载时间吗？
+Let's also record how long the slowest requests take.|最慢的那些请求用时也记一下。
+Which devices should we use for the test?|测试使用哪些设备？
+Include an older phone and a recent model.|要包括一部较旧的手机和一部新机型。
+I'll add both to the acceptance checklist.|我会把两者都加进验收清单。|acceptance checklist 验收清单
+Please note the network conditions for each run.|请记录每轮测试时的网络状况。
+# 发布遇到问题|值班工程师/协调人|先明确影响范围，再报告恢复进度。
+We're seeing errors on the payment page.|我们发现支付页面在报错。
+Are all customers affected?|所有顾客都受影响吗？
+So far, we've only seen it on mobile browsers.|目前只在手机浏览器上发现这个问题。|so far 到目前为止
+Can we pause the release while you investigate?|你排查的时候能先暂停发布吗？
+I've paused it and notified the support team.|我已经暂停发布并通知了支持团队。
+Do we know when the errors started?|我们知道什么时候开始报错的吗？
+The first report came in shortly after noon.|第一条报告是中午刚过收到的。|come in 消息或请求传来
+Please give me an update in fifteen minutes.|请十五分钟后告诉我最新情况。
+I'll include what we've confirmed and what's still unclear.|我会说明已确认的情况和仍不清楚的部分。
+I'll use that to brief the customer service team.|我用这份信息给客服团队通报情况。|brief 作动词，向某人简要介绍
+# 组织交付交接|交接人/接手同事|把文件位置、遗留事项和联系人说清楚。
+I've put the latest files in the handover folder.|我把最新文件放进交接目录了。|handover 工作交接
+Which file should I open first?|我应该先打开哪个文件？
+Start with the checklist at the top.|先看最上面的清单。
+Are there any outstanding requests from the client?|还有没处理完的客户需求吗？|outstanding 尚未完成的
+They're waiting for a revised delivery schedule.|他们在等修订后的交付计划。
+Who can confirm the dates for me?|谁能帮我确认这些日期？
+Lena in operations has the latest shipping information.|运营部的莉娜有最新发货信息。
+Has she been introduced to the client?|已经有人把她介绍给客户了吗？
+Yes, I've copied you on that email thread.|已经介绍了，那串邮件也抄送给你了。
+I'll follow up with both of them this afternoon.|今天下午我会分别跟他们联系。
+# 决定是否接受临时方案|产品经理/技术同事|了解临时办法的局限、人工负担和期限。
+Is there a workaround we can use this week?|这周有什么临时解决办法吗？|workaround 临时替代办法
+We can export the results manually for now.|暂时可以手动导出结果。
+How much extra work would that involve?|这样会多出多少工作量？
+About half an hour a day for one person.|大约需要一个人每天多做半小时。
+Could someone check the files before they go out?|发出去之前能找人检查一下文件吗？
+Yes, but we'll need a backup for Friday.|可以，不过周五需要一个替班的人。|backup 在这里指后备人手。
+How long do you expect us to need this process?|你预计这套流程要用多久？
+The permanent fix should be ready next Tuesday.|正式修复应该下周二能完成。
+I'll set a reminder to review it that afternoon.|我会设个提醒，那天下午再核对一下。
+We can retire the manual process once the fix is verified.|验证修复后，我们就可以停用手动流程了。|retire 停用，淘汰
+# 复盘一次延期|主持人/项目成员|讨论可以改变的流程，确定下一次如何验证。
+Let's review what happened without assigning blame.|我们来回顾经过，先不追究谁的责任。|assign blame 归咎于某人
+We underestimated how long the final checks would take.|我们低估了最后核查所需的时间。
+What information were we missing at the start?|开始时我们缺少哪些信息？
+We didn't know each region needed a separate review.|我们不知道每个地区都需要单独审阅。
+When did that become clear?|什么时候才弄清楚这件事？
+Only after we'd sent out the first draft.|直到我们发出初稿以后。
+What could we change for the next project?|下个项目我们可以改进什么？
+Let's confirm the reviewers during the kickoff meeting.|在项目启动会上就把审阅人定下来。|kickoff meeting 项目启动会
+Would you add that to our standard checklist?|你愿意把这项加到标准清单里吗？
+I'll update it today and check how it works next month.|我今天更新，下个月看看执行效果。

@@ -1,0 +1,110 @@
+# 主持一场短会|主持人/产品经理|先讲清要做的决定，再约定各自的时间。
+We've got twenty minutes and one decision to make.|我们有二十分钟，需要做一个决定。
+Are we choosing a launch date today?|今天要定上线日期吗？
+We're deciding whether to include the new search feature.|我们要决定是否加入新的搜索功能。|whether to 是否做某事
+Could I start with what we heard from customers?|我可以先讲讲顾客怎么说吗？
+Yes, let's give that five minutes.|好，这部分先用五分钟。
+I'll focus on the two biggest concerns.|我会重点说两个最主要的顾虑。|focus on 重点讨论
+After that, we'll hear from engineering.|之后请工程团队介绍情况。
+Should we leave time for a vote?|需要留时间表决吗？
+Let's reserve the last three minutes for a decision.|最后三分钟留给决策。|reserve time 预留时间
+I'll keep an eye on the clock.|我会留意时间。|keep an eye on 留意
+# 线上会议声音断续|发言人/参会人|明确告诉对方哪里没听清，并请他从某一处继续。
+Can everyone hear me clearly now?|现在大家听得清吗？
+You're still cutting out a little.|你的声音还是有点断断续续。|cut out 声音或信号中断
+I'll turn off my camera for a moment.|我先关一下摄像头。
+That's better. Could you repeat the last figure?|好多了。能重复一下刚才最后那个数字吗？|figure 这里指数字
+We received just over two hundred responses.|我们收到了两百多份回复。
+Did you say two hundred or two thousand?|你说的是两百还是两千？
+Two hundred. I'll put the exact number in the chat.|两百。我把确切数字发到聊天框里。
+Thanks, I can see it now.|谢谢，现在看到了。
+Shall I go back to the previous slide?|要我翻回上一页吗？|go back to 回到
+No need. Please carry on from the second chart.|不用了，请从第二张图继续讲。|carry on 继续
+# 客气地打断一下|参会人/主持人|在议题切换前补充一项容易遗漏的信息。
+Sorry to jump in before we move on.|抱歉，换话题之前我想插一句。|jump in 插话
+Go ahead. Is it about the deadline?|请说，是关于截止日期的吗？
+It's about the people we're planning to invite.|和我们准备邀请的人有关。
+Have we missed a group?|我们漏掉了一个群体吗？
+We've only included people from the local offices.|我们只邀请了本地办公室的人。
+You'd like to include our remote colleagues too?|你想把远程办公的同事也请来吗？
+Exactly. They could join the discussion online.|对，他们可以在线参加讨论。
+Can we reach them through the same channel?|通过原来的渠道能联系到他们吗？
+I'll check with the event team after the meeting.|我会后向活动组确认一下。
+Let's add that to the list of open questions.|把这个放到待确认问题里吧。|open questions 尚未解决的问题
+# 同事没有开口|主持人/设计师|邀请较少发言的同事分享实际观察。
+Maya, how does this look from a design perspective?|玛雅，从设计的角度你怎么看？|from a design perspective 从设计角度
+I have one concern about the first screen.|我对第一个页面有个顾虑。
+Would you like to share your screen?|你要分享一下屏幕吗？
+Sure. Notice how far down the main button is.|好，看看主按钮的位置有多靠下。
+Is that an issue on smaller phones?|这在小屏手机上会有问题吗？
+Yes, some users never scroll far enough to see it.|会，一些用户根本不会往下滑到那里。
+What would you suggest we try first?|你建议我们先试什么？
+Let's move the explanation below the button.|我们可以把说明文字移到按钮下方。
+Could you show us both versions side by side?|能把两版放在一起让我们对比吗？|side by side 并排
+I'll have a comparison ready by lunch.|午饭前我会准备好对比图。|have something ready 备好某物
+# 把发散的讨论拉回来|主持人/同事|先承认新问题的价值，再决定何时讨论。
+That's worth exploring, but we're running short on time.|这值得研究，但时间有点不够了。|run short on time 时间快用完了
+I'd hate to lose the idea altogether.|我不想让这个想法就这么被忘了。
+Could we put it on next week's agenda?|能把它放进下周的议程吗？
+Yes, provided we set aside enough time.|可以，前提是要留够时间。|provided 表示条件，意为只要
+How much time would you need to present it?|介绍这个想法需要多少时间？
+Ten minutes for the idea and ten for questions.|讲想法十分钟，提问十分钟。
+I'll put you down for twenty minutes on Tuesday.|我会给你安排周二的二十分钟。|put someone down for 给某人登记安排
+I'll send a short note beforehand.|我会事先发一份简短说明。|beforehand 事先
+For now, can we return to the pricing decision?|现在可以回到定价决策上了吗？
+Yes, we still need to choose between two options.|可以，我们还有两个方案需要二选一。
+# 礼貌表达保留意见|分析师/经理|不同意结论时，先认可对方的观察，再说明另一种可能。
+I agree that sales went up after the campaign.|我同意，活动之后销量确实上升了。
+So you'd recommend running it again?|那你建议再办一次吗？
+I'd be cautious about drawing that conclusion.|我会谨慎看待这个结论。|draw a conclusion 得出结论
+What else could explain the increase?|还有什么可能解释这次增长？
+Our biggest competitor ran out of stock that week.|我们最大的竞争对手那周断货了。|run out of stock 售罄
+Do we know which products were affected?|我们知道哪些产品受到了影响吗？
+I have a list of the items that sold out.|我有一份售罄商品的清单。
+Could we compare those with the rest of the range?|可以把这些产品和其余产品做个比较吗？
+Yes, that would help us test the alternative explanation.|可以，这有助于检验另一种解释。
+Let's hold off on a second campaign until then.|在那之前，先别急着做第二次活动。|hold off on 暂缓
+# 先试点再推广|业务负责人/项目经理|商量小范围上线并约定停止条件。
+I'd like to roll this out to every store next month.|我想下个月把它推广到所有门店。|roll out 逐步推出
+Could we start with a small pilot instead?|我们可以先做个小规模试点吗？|pilot 试点
+What would a pilot tell us that we don't already know?|试点能告诉我们哪些现在还不知道的事？
+We haven't tested it during a busy weekend.|我们还没在繁忙的周末测试过。
+Which stores would you include?|你会选哪些门店？
+One downtown store and two in residential areas.|一家市中心门店和两家居民区门店。
+What would make you stop the trial early?|什么情况会让你提前停止试验？
+We'd stop if customers had to wait twice as long.|如果顾客的等候时间变成原来的两倍，我们就暂停。|twice as long 原来的两倍时长
+Can we review the results the following Monday?|接下来的周一可以一起看结果吗？
+Yes, I'll send the figures before the meeting.|可以，我会在会前发数据。
+# 争取一位同事支援|项目负责人/部门主管|把笼统的人手需求说成具体的工作量。
+Could I borrow someone from your team next week?|下周可以请你们组派个人支援吗？|borrow someone 临时请人帮忙，适合熟悉的团队
+What kind of support are you looking for?|你需要哪方面的支持？
+We need someone to review a brochure in English.|我们需要有人审阅一本英文宣传册。|brochure 宣传册
+Roughly how long would that take?|大概需要多长时间？|roughly 大概
+About two hours for the first pass.|第一轮大概要两个小时。|first pass 初审
+Would Tuesday afternoon be soon enough?|周二下午还来得及吗？
+Yes, if we can get comments back that day.|来得及，只要当天能拿到反馈。
+I'll ask Priya if she has room in her schedule.|我问问普丽娅的日程里还有没有时间。
+I'll send her the draft and a little background.|我会把初稿和一些背景信息发给她。
+Please let me know if you need another round.|如果还需要再审一轮，请告诉我。
+# 优先级冲突|同事/主管|两个任务撞期时，确认应该先交哪一个。
+I have two requests due by the end of the day.|我今天下班前有两个需求要交付。
+Which one is taking longer than expected?|哪一项比预计耗时更长？
+The regional breakdown needs another round of checks.|分地区明细还得再核对一轮。|regional breakdown 分区域明细
+Can the dashboard update wait until tomorrow?|看板更新能等到明天吗？
+Sales needs the latest totals for a call this afternoon.|销售团队下午开会需要最新的总数。
+Could you update just the totals for now?|你能先只更新总数吗？
+Yes, that would take about twenty minutes.|可以，大约需要二十分钟。
+Do that first, then finish the regional checks.|先做这个，再完成各地区数据核对。
+I'll tell sales when the full dashboard will be ready.|我会告诉销售团队完整看板什么时候更新好。
+Thanks for checking before changing the deadline.|谢谢你在调整截止时间之前先确认了一下。
+# 会议收尾分配行动项|主持人/同事|用最后一分钟确认分工、交期和沟通对象。
+Before we wrap up, let's confirm who owns each task.|结束前我们确认一下每项任务由谁负责。|wrap up 收尾
+I'll take the first draft of the training guide.|培训指南初稿我来写。|take 在分工时表示接下某项任务
+When can you share it with the group?|你什么时候能分享给大家？
+I'll post it by noon on Wednesday.|我会在周三中午前发出来。
+I'll ask the local team to review the wording.|我请当地团队审核措辞。|wording 措辞
+Who will contact the participants?|谁来联系参与者？
+Sam will handle that once the guide is approved.|指南通过后萨姆会负责这件事。
+Shall I send a reminder to the reviewers?|需要我提醒一下审阅的同事吗？
+Yes, please give them until Thursday afternoon.|需要，请给他们留到周四下午。
+I'll include those dates in the meeting notes.|我会把这些日期写进会议纪要。

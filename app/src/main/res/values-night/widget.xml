@@ -1,0 +1,9 @@
+<resources>
+    <color name="widgetPage">#251F1C</color>
+    <color name="widgetInk">#F2E6CF</color>
+    <color name="widgetLeaf">#C6D1A7</color>
+    <color name="widgetSub">#C2B3A0</color>
+    <color name="widgetRule">#4A4139</color>
+    <color name="widgetHot">#FFAB84</color>
+    <color name="widgetWash">#302E26</color>
+</resources>

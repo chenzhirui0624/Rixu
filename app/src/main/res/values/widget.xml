@@ -1,0 +1,25 @@
+<resources>
+    <string name="widget_blurb">当天清单、快速添加、续听英语。拉高后可以记餐、写日记和开始专注。</string>
+    <string name="widget_today">日序 · 今天</string>
+    <string name="widget_count">清单</string>
+    <string name="widget_home">宠物家园</string>
+    <string name="widget_speak">一句话安排</string>
+    <string name="widget_new">新建待办</string>
+    <string name="widget_check">勾选</string>
+    <string name="widget_list">打开今天的清单</string>
+    <string name="widget_next">安排下一件事</string>
+    <string name="widget_free">留点时间给自己</string>
+    <string name="widget_english">英语</string>
+    <string name="widget_listen">职场英语 · 继续听</string>
+    <string name="widget_play">续听</string>
+    <string name="widget_eat">记餐</string>
+    <string name="widget_journal">日记</string>
+    <string name="widget_focus">专注</string>
+    <color name="widgetPage">#FBF7EF</color>
+    <color name="widgetInk">#3C2D25</color>
+    <color name="widgetLeaf">#586345</color>
+    <color name="widgetSub">#74685D</color>
+    <color name="widgetRule">#E3D7C6</color>
+    <color name="widgetHot">#AA4D30</color>
+    <color name="widgetWash">#F0ECDD</color>
+</resources>

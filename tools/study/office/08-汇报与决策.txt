@@ -1,0 +1,110 @@
+# 三十秒说清进展|主管/负责人|先用一句话说明结果，再讲需要决定的事。
+Give me the short version before we go in.|进去之前先跟我讲个简短版。|the short version 简明扼要的说法
+We're on schedule, but we need a decision on staffing.|目前进度正常，不过人手安排需要拍板。
+What's the most urgent gap?|现在最急缺的是什么？
+We need someone to cover evening calls next week.|下周需要人接晚间电话。
+Can the current team handle those calls?|现在的团队能接吗？
+Only if we delay training for the new hires.|得推迟新员工的培训才行。|new hires 新入职的员工
+Which option do you recommend?|你建议选哪一个？
+I'd bring in temporary help for five evenings.|我建议找人临时支援五个晚上。|bring in 请人加入
+How soon do you need an answer?|最晚什么时候得答复你？
+By noon today so I can confirm the shifts.|今天中午之前，这样我好确认排班。
+# 说明一笔超预算支出|财务经理/部门负责人|区分一次性费用和后续支出。
+Why did shipping costs go over budget this month?|这个月的运输费怎么超预算了？|go over budget 超出预算
+We paid for an urgent delivery to our new store.|我们给新店安排了一次加急配送。
+Was that expense part of the opening plan?|开店计划里有这笔开支吗？
+No, the original shipment arrived a week late.|没有，原来那批货晚到了一周。
+Should we expect similar charges next month?|下个月还会有类似的费用吗？
+It was a one-time expense tied to the opening date.|这是赶开业日期产生的一次性费用。|one-time expense 一次性支出
+Can we recover any of the cost from the carrier?|能向承运商追回部分费用吗？
+I've filed a claim and attached the delivery records.|我已经提出了索赔，附上了配送记录。|file a claim 提出索赔
+Keep that separate from next month's savings.|这笔款项跟下个月节省的费用分开记。
+I'll list it as a pending claim in the report.|我会在报告里单列为待处理的索赔。
+# 解释一个时间预估|部门经理/项目经理|把估算的前提和余量讲清楚。
+How did you arrive at three weeks?|三周这个时间是怎么算出来的？|arrive at 得出
+We allowed two weeks for setup and one for testing.|我们给配置留了两周，测试留了一周。
+Does that include the client's review?|里面包括客户审核的时间吗？
+Only the first round of comments is included.|只包括第一轮反馈。
+What if they ask for major changes?|他们要是要求大改呢？
+We'd need to revisit the delivery date.|那就需要重新考虑交付日期了。|revisit 重新考虑
+Where do we have a little room to move?|有哪些环节时间还能挪一挪？
+We can prepare the training materials during testing.|可以在测试期间准备培训材料。
+Would that give us a few extra days?|这样能多匀出几天吗？
+It should give us about two days of breathing room.|应该能给我们留出大约两天的余量。|breathing room 周转余地
+# 说清两个备选方案|业务主管/汇报人|比较眼前成本和长期维护负担。
+Walk me through the two options again.|再给我梳理一遍这两个方案。|walk someone through 给人逐步讲解
+We can rent the equipment or buy it outright.|我们可以租用设备，也可以一次性买下。|outright 一次付清
+Which one costs less at the start?|哪一种前期花的钱更少？
+Renting keeps the initial payment low.|租用能降低首笔支出。
+Who takes care of repairs under the rental agreement?|按租赁协议谁负责维修？
+The supplier handles repairs and provides a replacement.|供应商负责维修并提供替换设备。
+And if we buy, how long would we keep it?|要是买下来，我们会用多久？
+At least four years if our needs stay the same.|需求不变的话，至少用四年。
+Which way are you leaning?|你更倾向于哪种？|lean toward 倾向于
+I'd rent until we know how often we'll use it.|我会先租，等弄清使用频率再说。
+# 承认暂时答不上来|高管/汇报人|区分已确认的信息和待核实的问题。
+Can you confirm that every branch is ready?|你能确认所有分店都准备好了吗？
+I can confirm the city branches are ready.|我能确认市区的分店准备好了。
+What about the stores outside the city?|那市区以外的门店呢？
+I don't have a reliable update on those yet.|我还没有拿到那些店的确切进展。|reliable 可靠的
+Who would have the latest information?|谁有最新消息？
+Our regional manager is checking with each location.|大区经理正在逐店核实。
+When can you give us a firm answer?|什么时候能给我们一个确切答复？|a firm answer 确切的答复
+I'll have an answer by the end of the day.|我会在今天下班前给答复。
+Please flag any stores that need extra help.|请把需要额外帮助的店标出来。|flag 标记并提醒注意
+I'll include a contact person for each one too.|我也会为每家店附上一位联系人。
+# 汇报突发缺货|店长/区域经理|说明眼下影响和可立即采取的措施。
+We're running low on the featured item.|主推商品的库存快见底了。|run low on 所剩不多
+How long will the remaining stock last?|剩余库存够卖多久？
+Until tomorrow morning at the current pace.|照目前的速度能撑到明天早上。
+Can another branch send you some stock?|其他分店能调点货过来吗？
+The north branch can spare two boxes.|北店能匀出两箱。|spare 腾出
+Would that cover the weekend rush?|够应付周末客流高峰吗？
+It would get us through Saturday, but probably not Sunday.|能撑过周六，周日恐怕不行。
+Let's arrange the transfer and adjust the promotion.|那就安排调货，再调整一下促销活动。
+Should we limit the offer to one per customer?|要不要把优惠改成每人限购一件？|limit to 限制为
+Yes, and make that clear at the entrance.|好，在入口处把规则写清楚。
+# 为新岗位争取预算|团队负责人/部门总监|用工作量和替代方案说明招聘理由。
+I'd like approval to add a support role.|我想申请增设一个客服岗位。|approval 批准
+Where is the team falling behind?|团队目前哪些工作跟不上？
+Customers are waiting two days for a first reply.|客户要等两天才能收到首次回复。
+Have you tried changing the shift pattern?|试过调整排班方式吗？
+We moved someone to evenings, but mornings got worse.|我们调了一个人去上晚班，结果早上更忙不过来了。
+Would a part-time position solve the immediate problem?|先设个兼职岗能解决眼下的问题吗？|part-time 兼职的
+It would help if we scheduled the hours before noon.|如果安排在中午之前上班，就会有帮助。
+How would you know whether it's working?|你怎么判断这样做是否有效？
+I'd track how many requests we answer the same day.|我会跟踪有多少请求能在当天回复。|the same day 当天
+Bring me a cost estimate for a three-month trial.|给我一份试行三个月的费用估算。
+# 汇报没有按时完成的原因|主管/经办人|直接说明失误、影响和补救安排。
+I was expecting the final copy yesterday.|我原本以为昨天就能拿到终稿。
+I missed the deadline and should have warned you sooner.|我没赶上截止日期，应该早些告诉你。|miss the deadline 错过截止日期
+What held it up?|是什么耽误了？
+I underestimated how long the final edits would take.|我低估了最后修改所需的时间。|underestimate 低估
+Does that affect the print deadline?|这会影响送印时间吗？
+Only if we miss the slot this afternoon.|如果错过今天下午的时段才会影响。
+What's still outstanding?|还有什么没做完？|outstanding 此处指尚未完成
+I need to check two captions and export the file.|还要核对两处图片说明，然后导出文件。
+Send me the captions now so I can help.|现在把图片说明发给我，我来帮忙。
+I'll send them over and book the afternoon slot.|我马上发过去，再订好下午的时段。
+# 争取缩小讨论范围|汇报人/高管|在时间不足时聚焦最关键的决定。
+We have time for one more decision today.|今天剩下的时间只够再做一个决定。
+Which issue would you put first?|你会把哪个问题放在最前面？
+I'd settle the venue before we discuss catering.|我会先把场地敲定，再讨论餐饮。|settle 敲定
+Is the venue likely to sell out?|场地很可能被订满吗？
+They're holding our reservation until tomorrow.|他们只把我们的预订保留到明天。|hold a reservation 保留预订
+Can we change the date after we book?|订好以后还能改日期吗？
+We can change it once at no extra charge.|可以免费改一次。|at no extra charge 不额外收费
+Then let's confirm the venue this afternoon.|那就今天下午确认场地。
+I'll bring the menu options to our next meeting.|我会把可选菜单带到下次会上。
+Please include a vegetarian option for each course.|请给每道菜都列一个素食选项。
+# 记录授权范围|负责人/主管|确认获批内容、金额上限和复核时间。
+Can I check exactly what was approved today?|我能确认一下今天具体批准了什么吗？
+You can proceed with the first workshop only.|你们可以先办第一场工作坊。|proceed with 继续开展
+Does that include buying the materials?|这包括购买材料吗？
+Yes, within the budget we discussed this morning.|包括，别超出我们今天上午谈好的预算。|within the budget 在预算之内
+Should I sign the agreement for the whole series?|那我要签下整个系列的协议吗？
+No, ask for a separate agreement for this session.|先不用，请他们单独为这一场出份协议。
+When should we review the remaining sessions?|剩下几场我们什么时候再看？
+Let's wait until we've heard from the first group.|等听完第一批参与者的反馈再说。
+I'll put the decision and spending limit in writing.|我会把决定和支出上限写下来。|put in writing 形成书面记录
+Please send me a copy for my records.|请给我发一份留档。

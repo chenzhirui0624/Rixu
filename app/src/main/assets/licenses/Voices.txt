@@ -1,0 +1,9 @@
+日序 · 英语朗读
+
+内置课程、1,000 句职场对话、双语拓展例句的预制语音及配套扩展包均为本地合成示范。请结合上下文练习，不作为口语测评或唯一正确的译法。手机也可以使用自己安装的离线语音。
+
+使用 Kokoro-82M 及 kokoro-onnx，主要音色为 af_heart、am_michael。安装包不包含合成模型、引擎和模型权重。
+https://huggingface.co/hexgrad/Kokoro-82M （Apache-2.0）
+https://github.com/thewh1teagle/kokoro-onnx （MIT）
+
+基础课程与职场对话为日序编写。双语拓展例句由 Tatoeba 社区贡献，逐句保留中英文作者和原句编号，详见 Tatoeba 署名说明。

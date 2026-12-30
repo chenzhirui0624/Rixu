@@ -1,0 +1,110 @@
+# 第一天找人报到|新人/前台|礼貌说明来意，并确认如何领取访客证。
+Hi, I'm here for my first day on the marketing team.|你好，今天是我在市场部报到的第一天。
+Welcome aboard. Who are you meeting this morning?|欢迎加入。上午是谁接待你？|welcome aboard 欢迎加入团队
+I'm supposed to meet Daniel in the main lobby.|我约好在大厅见丹尼尔。|be supposed to 按约定应该
+You're in the right building. I'll let him know.|楼没找错。我通知他一声。
+Do I need a badge to get upstairs?|上楼需要门禁卡吗？|badge 工牌或通行证
+Yes, I can issue a temporary one for today.|需要，我可以先给你办张今天用的临时卡。
+Where should I pick up my permanent badge?|我的正式工牌要去哪里领？
+The security desk is just past the elevators.|安保服务台就在电梯再往前一点。|just past 刚过某处
+Should I return this one to you later?|这张临时卡晚点还给你吗？
+You can leave it with security when you get yours.|你领正式卡时把它交给安保人员就行。
+# 弄清汇报关系|新人/主管|询问日常任务由谁安排，跨组工作由谁审批。
+Could you help me understand how the team is organized?|能帮我理一理团队分工吗？
+You'll report to me, but you'll work closely with sales.|你向我汇报，但会和销售团队密切合作。|report to 向某人汇报
+Who sets my priorities from week to week?|我每周的工作重点由谁来定？
+We'll agree on those during our Monday check-in.|我们在周一的例会上一起定。|check-in 简短碰头会
+What if sales needs something urgent in the meantime?|要是期间销售团队有急事怎么办？|in the meantime 在此期间
+Bring me the request before you change your schedule.|先把需求拿给我看，再调整你的排期。
+Who signs off on travel expenses?|差旅费用由谁审批？|sign off on 批准
+Our department head approves anything over the usual limit.|超过常规限额的都由部门负责人审批。
+Is that limit listed in the team handbook?|那个限额在团队手册里列出来了吗？
+Yes, it's under travel and accommodation.|对，在差旅住宿这一栏里。|accommodation 住宿
+# 申请共享目录权限|新人/技术支持|说明自己能看见什么、需要哪种访问权限。
+I can open the project folder but not the files inside.|我能打开项目文件夹，但打不开里面的文件。
+What message do you see when you try?|尝试打开时出现什么提示？
+It says I need permission from the owner.|提示我需要所有者授权。
+Do you need to edit the files or just read them?|你需要编辑还是只读？
+Read access is enough for the first week.|第一周只读权限就够了。|read access 读取权限
+Please send a request through the service portal.|请通过服务平台提交申请。
+Should I list the whole folder or the individual files?|我是写整个目录，还是列出单个文件？
+List only the files you'll use for training.|只列培训会用到的文件。
+I've submitted the request and copied my manager.|申请已提交，也抄送给我的主管了。|copy someone 抄送某人
+You'll get a notification once the owner approves it.|所有者批准后你就会收到通知。
+# 邀同事喝咖啡|同事/新人|轻松发起短聊，并了解日常安排。
+I'm heading downstairs for coffee. Care to join me?|我正要下楼喝咖啡，要一起吗？|Care to join me 轻松地邀请熟人
+Sure, as long as we're back before the team call.|好啊，只要能赶在团队通话前回来就行。
+We've got about twenty minutes to spare.|我们大概还有二十分钟空闲。|to spare 可以腾出来的
+Do people usually eat lunch together here?|这边大家午饭通常一起吃吗？
+A few of us bring lunch and sit outside.|我们几个人会带饭，坐在外面吃。
+That sounds nice. Is there a fridge on our floor?|听起来不错。我们这一层有冰箱吗？
+There's one in the kitchen near the back stairs.|后面楼梯附近的茶水间有一台。
+Would you mind showing me on the way back?|回去时能顺路指给我看吗？|on the way back 在回去的路上
+Not at all. I'll show you the quiet rooms too.|当然可以。我也带你看看静音室。
+Thanks, I have a client call this afternoon.|谢谢，我下午要和客户通个电话。
+# 听不懂团队术语|新人/同事|听到内部说法时，开口确认含义和用法。
+I keep hearing people mention the weekly readout.|我一直听大家说每周的成果分享。|readout 此处指项目成果分享
+That's where we share updates with the wider team.|那是我们向更多团队成员分享进展的场合。
+Is it a written update or a live presentation?|是书面更新还是现场汇报？
+Usually a short talk followed by questions.|通常先简短汇报，然后大家提问。|followed by 接下来是
+Am I expected to speak this week?|这周需要我发言吗？
+No, feel free to listen in this time.|不用，这次你旁听就好。|listen in 旁听
+Could I see an example from last week?|可以给我看看上周的例子吗？
+I'll share the slides after our call.|我们通话结束后我把幻灯片分享给你。
+Is there a list of other terms we use?|团队还有别的常用术语表吗？
+There's a glossary at the end of the handbook.|手册末尾有个术语表。|glossary 术语表
+# 约第一次一对一沟通|主管/新人|商量沟通节奏、会前准备和记录方式。
+Let's find a regular time for our one-on-one.|我们找个固定时间单独聊聊吧。|one-on-one 一对一沟通
+Thursday mornings are usually quiet for me.|我周四上午通常比较空。
+Would every other Thursday work for you?|隔周周四一次，你方便吗？|every other Thursday 每隔一个周四
+Could we meet weekly while I'm getting started?|我刚上手这段时间能每周见一次吗？
+That makes sense. Let's try it for a month.|有道理。我们先试一个月。
+Should I prepare an agenda each time?|每次需要我准备议程吗？
+Just bring one thing that's going well and one concern.|说一件进展顺利的事和一个让你担心的问题就好。
+Where should I keep track of our action items?|我们谈好的行动项记在哪里合适？|keep track of 跟踪记录
+We can use a private document that we both edit.|我们可以用一份仅限彼此编辑的私人文档。
+I'll set that up before Thursday.|我周四前把它建好。
+# 旁听客户电话|新人/资深同事|请求旁听一次客户电话并确认保密要求。
+Could I sit in on your next call with the client?|下次和客户通话时我能旁听吗？|sit in on 列席旁听
+Let me check whether the client is comfortable with that.|我先确认客户是否愿意。
+I'm happy to take notes if that helps.|有需要的话我很乐意做笔记。
+That would be useful, especially during the product demo.|那就太有用了，尤其是产品演示的时候。
+Is there anything I should leave out of the notes?|有什么内容不该记下来吗？|leave out 省略
+Please leave out names and contact details.|请别记姓名和联系方式。
+Should I introduce myself at the start?|开始时我需要自我介绍吗？
+Yes, I'll explain your role and ask again for permission.|需要，我会说明你的角色，再征求一次同意。
+When can we compare our notes afterward?|结束后我们什么时候可以核对一下笔记？
+Let's take ten minutes right after the session.|就在通话结束后留十分钟吧。
+# 试用期阶段目标|新人/主管|把抽象的进步要求换成能观察到的结果。
+Could we review my goals for the first three months?|我们能一起看看我前三个月的目标吗？
+I'd like you to run a small workshop independently.|我希望你能独立组织一场小型工作坊。|independently 独立地
+What would count as independent work here?|在这里，怎么才算独立完成？|count as 算作
+You'd draft the plan and coordinate the speakers.|你负责起草方案，协调各位主讲人。
+Can I still ask someone to review the agenda?|我还能请人帮我看一下议程吗？
+Of course. A second opinion is always welcome.|当然。多听一个人的意见总是好的。|a second opinion 另一份独立意见
+How will we know if the workshop was useful?|我们怎么判断工作坊有没有用？
+We'll ask the team what they put into practice afterward.|结束后我们会问团队成员把哪些内容用到了工作中。|put into practice 付诸实践
+I'll add that to the project plan.|我会把这一点放进项目计划。
+Let's revisit these goals in six weeks.|六周后我们再一起看看这些目标。|revisit 重新讨论
+# 找合适的沟通渠道|同事/新人|分清闲聊、正式决策与紧急事项分别用什么渠道。
+Did you see the note about the change in scope?|你看到关于范围调整的那条说明了吗？|scope 工作范围
+I saw a few messages, but I missed the decision.|我看到一些消息，但没看到最后的决定。
+We record final decisions in the project log.|最终决定我们都会记在项目日志里。
+Should I post quick questions in the group chat?|简单的问题我可以发群里吗？
+Yes, just tag the person who can answer.|可以，记得点名提醒能回答的人。|tag 提及并提醒某人
+What if something needs immediate attention?|要是有事情需要马上处理呢？
+Call the person on duty and leave a short update.|打给值班同事，再留一条简短说明。|on duty 值班中
+Where can I find the duty roster?|我在哪里能找到值班表？|duty roster 值班表
+It's pinned at the top of the team chat.|就在团队群聊的置顶位置。
+I'll save the link so I can find it quickly.|我把链接存一下，方便马上找到。
+# 提交第一笔报销|新人/行政同事|确认报销凭证、项目编号和缺项处理。
+I'm filing my first expense claim today.|我今天第一次申请报销。|file an expense claim 提交报销申请
+Have you got the receipts for the train tickets?|你有火车票的报销凭证吗？
+I have the electronic receipts and the booking confirmation.|电子凭证和预订确认单我都有。
+Great. Please enter the project code on each line.|很好。请在每一行填上项目代码。
+Which code should I use for the client visit?|去拜访客户应该用哪个代码？
+Use the one listed in your travel approval.|用出差审批单上列出的那个。
+I can't find the receipt for my taxi ride.|我的打车凭证找不到了。
+Ask the taxi company for a copy before submitting the claim.|提交申请之前，先让出租车公司补一份。
+Can I save the other items as a draft?|其他几项可以先存草稿吗？
+Yes, the system will keep them until you submit.|可以，系统会一直保存到你提交为止。

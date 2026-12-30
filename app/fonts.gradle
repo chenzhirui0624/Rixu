@@ -1,0 +1,31 @@
+// Use only intact official TTFs. The original licence PDF ships in assets/legal.
+// The input font archive may be reused on subsequent offline builds.
+def miZip = file(System.getenv('RIXU_MISANS_ZIP') ?: (System.properties['user.home'] + '/.rixu-android/MiSans.zip'))
+def miRes = layout.buildDirectory.dir('generated/miResources')
+def miFonts = [
+    Regular: '9c120f0a849bc0aa5048daae2a3c0f6eecd828b5b33fce682a9622833f5feea6',
+    Demibold: '209bc982dda59dc05f6dda1c6145b91dea8fd24a28f903fe7f009313b06dc8e3'
+]
+tasks.register('prepareMiFonts') {
+    if (miZip.exists()) inputs.file(miZip)
+    inputs.property("fonts", miFonts)
+    outputs.dir(miRes)
+    doLast {
+        if (!miZip.isFile()) throw new GradleException("请从 https://hyperos.mi.com/font/zh/download/ 取得简体中文 MiSans.zip，使用 RIXU_MISANS_ZIP 指定位置或存放在 " + miZip)
+        def output = new File(miRes.get().asFile, 'font')
+        output.mkdirs()
+        new java.util.zip.ZipFile(miZip).withCloseable { zip ->
+            miFonts.each { name, expected ->
+                def entry = zip.getEntry("MiSans/ttf/MiSans-" + name + ".ttf")
+                if (entry == null || entry.size > 10000000) throw new GradleException("请确认使用的是小米官方 MiSans 简体中文字体压缩包。")
+                def data = zip.getInputStream(entry).withCloseable { it.bytes }
+                def sha = java.security.MessageDigest.getInstance("SHA-256").digest(data).encodeHex().toString()
+                if (sha != expected) throw new GradleException("MiSans " + name + " 版本不匹配，请核对来源及授权。")
+                new File(output, "misans_" + name.toLowerCase(Locale.ROOT) + ".ttf").bytes = data
+            }
+        }
+    }
+}
+android.sourceSets.main.res.srcDir(miRes)
+tasks.named('preBuild').configure { dependsOn('prepareMiFonts') }
+

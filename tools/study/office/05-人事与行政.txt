@@ -1,0 +1,110 @@
+# 预约会议室|同事/前台|确认人数、设备和可用时间。
+Do we have a room for six this afternoon?|今天下午有没有能坐六个人的会议室？|a room for six 可容纳六人的房间
+How long will you need it for?|你们要用多久？
+About an hour, starting at two if possible.|大约一小时，最好能从两点开始。
+The large room is booked until half past two.|大会议室一直有人订到两点半。|be booked 已被预订
+Could we use one of the smaller rooms instead?|我们可以换到小会议室吗？
+There's one by the kitchen, but it has no screen.|茶水间旁边有一间，但没有屏幕。
+We'll need a screen to show the new designs.|我们得用屏幕展示新设计。
+In that case, how about the training room upstairs?|那楼上的培训室怎么样？|in that case 这样的话
+That would be great. Does it have a camera too?|那太好了，那边也有摄像头吗？
+Yes, and I'll reserve it under your name.|有的，我会用你的名字预订。
+# 门禁卡失灵|员工/前台|描述门禁异常并问清临时安排。
+My badge stopped working at the main entrance.|我的门禁卡在正门刷不出来了。|badge 此处指门禁工牌
+Did the reader show a red light?|读卡器亮红灯了吗？
+Yes, even after I took the card out of my wallet.|是的，把卡从钱包里拿出来也一样。
+Can I see another form of identification?|能给我看一下其他身份证件吗？
+Would my driver's license be enough?|驾照可以吗？
+That's fine. Your access expired yesterday.|可以，你的门禁权限昨天到期了。|expire 到期
+My contract was renewed last week.|我上周已经续签合同了。
+I'll check with personnel and issue a temporary pass.|我会跟人事核对，先给你办张临时通行证。
+Does that get me into the parking garage as well?|这张证也能让我进停车场吗？|get me into 让我进入
+Only the office. Please use the visitor entrance downstairs.|只能进办公室。停车请走楼下访客入口。
+# 申请年假|员工/经理|说明休假日期和交接人选。
+I'd like to take the last week of May off.|我想在五月最后一周休假。|take time off 请假休息
+Have you checked your remaining leave balance?|你查过还剩多少假了吗？
+I have seven days left for this year.|我今年还剩七天。
+Who could cover your accounts while you're away?|你不在时谁能接手你负责的客户？|cover your accounts 代管你负责的客户
+Ben has offered to handle routine requests.|本主动提出由他处理日常请求。
+What about the contract that's due for renewal?|那份快要续签的合同呢？
+I can finish that before I go.|我走之前能办好。
+Then go ahead and submit the request online.|那就去网上提交申请吧。|go ahead 去做吧
+Should I block the dates on our shared calendar?|我要在共享日历上把那几天标成忙碌吗？
+Yes, once you receive the approval email.|要，收到批准邮件后再标。
+# 协商调班|值班同事/搭档|交换班次并请主管确认。
+Could we swap shifts next Friday?|下周五咱们能换个班吗？|swap shifts 换班
+Are you on the early shift that day?|你那天是早班吗？
+Yes, and I have a morning appointment.|是的，但我上午有约。
+I can start early, but I need Thursday evening off.|我可以上早班，不过周四晚上我得休息。
+I could cover Thursday evening for you.|周四晚上我可以替你。
+Would that leave you enough time between shifts?|那样两班之间你来得及休息吗？|between shifts 两班之间
+It would, since I'd be working late on Friday.|来得及，因为周五我上晚班。
+Let's run it by our supervisor before we switch.|我们换之前先征求一下主管的意见吧。|run it by someone 征求某人的意见
+I'll send her the proposed schedule now.|我这就把调整后的排班建议发给她。
+I'll update the roster once she confirms.|她确认后我来更新排班表。
+# 核对工资单|员工/薪酬专员|问清缺少的一项补贴何时到账。
+Could you help me read this month's payslip?|能帮我看一下这个月的工资单吗？|payslip 工资单
+Which line are you looking at?|你在看哪一项？
+I can't find the travel allowance anywhere.|我怎么也找不到交通补贴。
+When was your request approved?|你的申请是什么时候批的？
+It went through on the last Friday of the month.|这个月最后一个周五批下来的。|go through 获批
+That was just after our payroll cutoff.|那刚好过了我们的薪资结算截止日。|payroll cutoff 薪资结算截止日
+Does that mean it'll be included next month?|意思是这笔钱下个月会一起发吗？
+Yes, it'll appear as a separate payment.|是的，会单独列成一笔款项。
+Is there anything else I need to submit?|我还需要交什么东西吗？
+No, I can see the approval in the system.|不用，我在系统里能看到已获批。
+# 电脑送修|员工/技术支持|报修电脑并商量借用备用机。
+My laptop shuts down whenever I unplug it.|我的笔记本电脑一拔电源就关机。|unplug 拔掉电源
+Does the battery icon show a full charge?|电池图标显示充满了吗？
+It stays at zero even when it's plugged in.|就算插着电也一直显示电量为零。
+Can you bring it to the help desk before lunch?|午饭前能拿到技术支持台吗？
+I'm presenting this afternoon. Is there a spare laptop?|我下午要做演示，有备用电脑吗？|spare 备用的
+We can lend you one for the day.|我们能借给你用一天。
+Will I have access to my usual software?|我能用平时那些软件吗？
+Most of it, but tell me if anything is missing.|大部分能用，少了什么就告诉我。
+Should I back up my files first?|我需要先备份文件吗？|back up 备份
+Yes, please use the company drive before you come over.|需要，过来之前请备份到公司网盘。
+# 申请采购显示器|员工/采购员|弄清下单手续和交付周期。
+How do I request a second monitor?|我想再申请一台显示器，怎么办？|monitor 电脑显示器
+Our equipment catalog lists the approved models.|设备目录里列着获准购买的型号。
+Can I choose any size on that list?|清单上的尺寸都可以选吗？
+The larger sizes require a short explanation.|大尺寸的要简单写一下原因。
+I often have to compare documents side by side.|我经常要并排比对文档。|side by side 并排
+Put that in the comments box on the form.|在表格的备注栏里写上这句话。
+Which budget code should I use?|我应该填哪个预算代码？
+Your team lead can give you the right one.|你们组长能告诉你该填哪一个。
+What's the usual lead time after approval?|获批后通常要等多久到货？|lead time 从下单到交付的时间
+Allow about five working days for delivery.|请预留大约五个工作日送货。
+# 访客来公司|接待人/前台|确认来访人员的入楼安排。
+Two guests from our supplier are arriving at ten.|供应商那边有两位客人十点到。
+Have you registered their names with security?|你向安保部门登记过他们的姓名了吗？|register with 向某方登记
+Yes, but one of them is bringing an interpreter.|登记了，不过其中一位要带一名口译员。
+We'll need the interpreter's name as well.|口译员的姓名我们也需要。
+Can I add it to the existing booking?|我能把名字补到现有预约里吗？
+You can edit the guest list until nine.|九点以前你都能修改访客名单。
+Where should I meet them when they arrive?|他们到了以后我该在哪里接人？
+Please meet them at the reception desk in the lobby.|请到大堂前台接他们。|lobby 大堂
+Do they need to keep their badges visible?|他们需要一直把访客证佩戴在显眼处吗？|keep something visible 让某物保持可见
+Yes, and return them on the way out.|需要，离开时还要归还。
+# 寄送合同原件|经办人/收发室|选择快递方式并保留签收凭证。
+I need to send these signed originals today.|这些签好字的原件今天得寄出去。|signed originals 已签字的原件
+Is this a domestic shipment?|这是寄往国内的吗？
+Yes, the recipient is in another city.|是的，收件人在另一个城市。
+Do you need a signature on delivery?|需要收件人签收吗？|signature on delivery 送达时签字
+Yes, and we'd like proof that it arrived.|是的，我们还想保留送达凭证。
+Then I'd recommend the express service with tracking.|那我建议用可跟踪的特快专递。
+When is the last pickup today?|今天最后一次揽件是几点？|pickup 此处指揽件
+The courier usually comes around four.|快递员一般四点左右来。
+Could you email me the tracking number afterward?|寄出后能用邮件把单号发给我吗？
+Write your address here and I'll send it over.|把你的邮箱写在这里，我会发给你。
+# 离职前归还设备|员工/行政专员|逐项确认归还清单和电子回执。
+Here's the equipment I'm returning before I leave.|这是我要在离职前归还的设备。
+Let me pull up the list assigned to you.|我调出登记在你名下的清单看看。|pull up 调出资料
+I have the laptop, charger and headset here.|电脑、充电器和耳机都在这里。
+There's also a docking station on your record.|记录上还有一个扩展坞。|docking station 扩展坞
+I left that at my desk for my replacement.|那个我留在工位上给接替我的人了。
+We still need to transfer it to their name.|我们还得把它转到对方名下。
+Can we do that while I'm here?|可以趁我在这儿就办了吗？
+Yes, if your manager confirms the handover.|可以，需要你的经理确认交接。|handover 交接
+Will I get a receipt for everything I've returned?|归还的物品都有回执吗？
+You'll get an itemized receipt by email this afternoon.|今天下午你会收到一封邮件，附有逐项列明的回执。

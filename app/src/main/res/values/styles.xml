@@ -1,0 +1,9 @@
+<resources>
+    <color name="paper">#FBF7EF</color>
+    <style name="Theme.Rixu" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">@color/paper</item>
+        <item name="android:colorAccent">#586345</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

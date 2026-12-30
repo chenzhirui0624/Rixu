@@ -1,0 +1,110 @@
+# 因航班延误改约|出差人/接待方|说明新的抵达时间并保留线上备选。
+My flight has been delayed by two hours.|我的航班延误了两个小时。|be delayed by 延误多长时间
+Will you still make it to the afternoon meeting?|下午的会你还赶得上吗？|make it to 及时赶到
+I might miss the first half if traffic is heavy.|如果堵车，我可能会错过上半场。
+We could move your presentation to the end.|可以把你的演示挪到最后。
+That would help. Is there a way to join remotely?|那会有帮助，有办法远程参加吗？
+I'll send you a link as a backup.|我会发给你一个链接备用。|as a backup 作为备用
+Could someone take notes during the opening discussion?|开场讨论时能请人做笔记吗？
+I'll ask our coordinator to share the key points.|我会请协调员把要点分享给你。
+I'll update you as soon as we land.|我们一落地我就告诉你进展。
+Safe travels. We'll keep your slot open.|一路平安，我们会给你留着那个时段。
+# 酒店分别开账单|住客/前台|把住宿和个人消费分开结算。
+Could I get separate bills for my stay?|我的住宿费用能分开出账单吗？|separate bills 分开的账单
+Which charges would you like to pay separately?|你想把哪些费用分开付？
+Please put the room and breakfast on the company bill.|请把房费和早餐费记在公司账单上。
+That leaves the laundry and the minibar.|那就剩洗衣和迷你吧的费用。
+I'll pay for those with my personal card.|这两项我用自己的卡付。|personal card 个人银行卡
+What name should appear on the company invoice?|公司发票的抬头应该写什么？
+Here's the full company name and billing address.|这是公司全名和账单地址。|billing address 账单地址
+Would you like a printed copy or an email?|你想要纸质版还是发到邮箱？
+An email is fine if both bills are attached.|两张账单都能附上的话，邮件就可以。
+I'll send them separately so they're easier to file.|我会分两封发，方便你归档。
+# 向司机说明下车位置|乘客/司机|说清园区入口并确认返回安排。
+I'm heading to the conference center by the river.|我要去河边的会议中心。|head to 前往
+Do you know which entrance you need?|你知道要走哪个入口吗？
+The invitation says the east gate for visitors.|邀请函上写的是访客走东门。
+That gate is on a street with limited access.|那个门在一条限制车辆通行的路上。
+How close can you drop me off?|你能把我送到离入口多近的地方？|drop me off 让我下车
+I can stop across from the public library.|我能在公共图书馆对面停。
+Can I walk from there with a suitcase?|我带着行李箱能从那里走过去吗？
+Yes, there's a ramp next to the steps.|可以，台阶旁边有坡道。|ramp 坡道
+Is that also a good place to get a ride back?|返程叫车也适合在那里等吗？
+For the return trip, use the taxi stand outside the library.|回去时去图书馆外面的出租车候车点。
+# 礼貌询问称呼|来访人/合作方|主动确认姓名读音和偏好的称呼。
+Before we start, could you say your name for me?|开始前能请你读一下自己的名字吗？
+Of course. It's pronounced just like the month of May.|当然，发音和英文的五月一样。|be pronounced 读作
+May, did I say that correctly?|梅，我念对了吗？
+Yes, and what would you like me to call you?|对了，那你希望我怎么称呼你？
+Please call me Lin when we're speaking.|我们交谈时请叫我林。
+How should I introduce you to the rest of the team?|我该怎么向团队其他成员介绍你？
+My full name and role would be perfect.|用我的全名和职务就很好。|full name 全名
+Is your family name listed first on this card?|这张名片上姓是放在前面的吗？|family name 姓氏
+Yes, Lin is my family name.|是的，林是我的姓。
+Thanks, I wanted to make sure I got that right.|谢谢，我想确保自己没有弄错。
+# 约跨时区的电话|同事/海外搭档|写明双方当地时间并轮换不便时段。
+What time is our call in your time zone?|按你所在时区算，咱们几点通话？|time zone 时区
+It starts at seven in the morning here.|我这里是早上七点开始。
+I didn't realize it was that early for you.|我没意识到你那里这么早。
+It's manageable once, but every week would be difficult.|偶尔一次能应付，每周都这样就有些困难了。|manageable 应付得来的
+Could we alternate between two time slots?|我们能在两个时段之间轮换吗？|alternate 交替
+I'd appreciate that. How late could you stay next week?|那太好了，下周你最晚能留到几点？
+I can stay until six on Wednesday.|周三我能留到六点。
+That gives us half an hour after my day starts.|那我开始上班后我们有半小时。
+I'll include both local times in the calendar invitation.|我会在日历邀请里写上两边的当地时间。
+Let's check again when the clocks change.|等时钟调整时咱们再核对一次。
+# 商务餐提前确认饮食需求|东道主/来宾|询问饮食限制并提出替代方案。
+We're choosing a restaurant for Thursday evening.|我们在选周四晚上吃饭的餐厅。
+Thanks for including me in the dinner.|谢谢你邀请我一起用餐。|include someone 把某人也算在内
+Do you have any dietary requirements we should know about?|你有什么需要我们留意的饮食要求吗？|dietary requirements 饮食要求
+I don't eat meat, but dairy products are fine.|我不吃肉，奶制品没问题。
+Would you prefer a place with a vegetarian menu?|有素食菜单的地方你会更喜欢吗？
+Yes, that would give me a few more choices.|是的，那样我可以多些选择。
+There's a place within walking distance of the hotel.|酒店附近有一家，走路就能到。|within walking distance 步行可达
+Could you send me the menu in advance?|能提前把菜单发给我吗？
+I'll send it along with the address this afternoon.|我今天下午把菜单和地址一起发给你。
+I'll meet you there after the last session.|最后一场活动结束后我去那里跟你会合。
+# 展会认识潜在合作方|参展人/来访者|快速介绍业务并约定一次具体跟进。
+What brings you to the exhibition this year?|今年是什么让你来参加展会的？|what brings you here 询问来意
+I'm looking for companies that offer staff training.|我在找能提供员工培训的公司。
+We run short workshops for retail teams.|我们为零售团队开设短期工作坊。
+Do you offer sessions in more than one language?|你们能用多种语言授课吗？
+Yes, we currently offer sessions in English and Mandarin.|可以，我们目前用英语和普通话授课。|Mandarin 普通话
+Could I see an example of a workshop outline?|能给我看看工作坊大纲的样本吗？
+This one focuses on handling returns at the counter.|这份主要讲怎样在柜台处理退货。
+That's relevant to our new store managers.|这跟我们新店长的工作很相关。|relevant to 和某事相关
+Would you have fifteen minutes tomorrow to discuss it?|你明天能抽十五分钟聊聊吗？
+Let's meet at your booth after the morning talk.|明天上午的演讲结束后咱们在你们展位见。
+# 对方说得太快|来访人/现场负责人|请对方分步重述并核实方向。
+Sorry, I missed the last part of those directions.|抱歉，刚才指路的最后一段我没听清。|miss 没听清
+No problem. How far did you get?|没关系，你听到哪一步了？
+I got as far as the elevators.|我听到电梯那里。|as far as 到……为止
+Take the elevator to the third floor first.|先坐电梯到三楼。
+Could we go one step at a time?|能一步一步说吗？|one step at a time 一次一步
+Sure. Turn left when you get out.|好，出了电梯往左拐。
+Then do I follow the signs for reception?|然后我顺着去前台的指示牌走吗？
+Follow those signs until you reach the glass doors.|沿着那些指示牌走到玻璃门那里。
+Is the training room just beyond those doors?|培训室就在那几扇门后面吗？
+Yes, it's the first room on your right.|对，在你的右手边第一间。
+# 协商节假日值守|协调人/异地同事|确认当地休假和可联系的时间。
+Is your office open next Monday?|你们办公室下周一开门吗？
+Monday is a public holiday here.|周一是我们这里的公共假日。|public holiday 公共假日
+Thanks for reminding me. When does your team return?|谢谢提醒，你们团队什么时候回来？
+Most of us will be back on Tuesday morning.|我们大部分人周二上午回来。
+Should we move the handover to Friday instead?|要不把交接提前到周五？|move to 改期到
+Friday afternoon would work if the files are ready.|文件准备好的话，周五下午可以。
+We'll have the files ready before lunch on Friday.|我们会在周五午饭前准备好文件。
+For anything urgent on Monday, use the support number.|周一遇到紧急情况就打支持热线。
+Is someone covering that line all day?|那条热线全天都有人值守吗？|cover a line 负责接听热线
+Only during our usual business hours.|只有我们正常营业时间才有人接听。
+# 告别并确认回程后的联络|访客/接待人|表达感谢并把口头约定落实到文件。
+Thank you for showing me around the office this week.|谢谢你这周带我参观办公室。|show someone around 带某人参观
+I'm glad you had time to meet the local team.|很高兴你有时间见到本地团队。
+Seeing the service desk in action was especially helpful.|能亲眼看看服务台怎样运作特别有帮助。|in action 正在运作
+Was there anything else you wanted to take home?|你还想带什么东西回去吗？
+A copy of the welcome guide would be useful.|要是能有一份入门指南就好了。
+I'll send you the version we can share externally.|我会把能对外分享的版本发给你。
+Once I'm back, I'll summarize the next steps we discussed.|我回去后会把我们讨论的后续安排整理一下。|once I'm back 等我回去后
+Could you copy our local manager on that email?|那封邮件能抄送给我们这里的经理吗？
+Of course. I'll check the names before I send it.|当然，发送前我会核对好名字。
+Have a smooth trip home, and let's stay in touch.|祝你回程顺利，咱们保持联系。

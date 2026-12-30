@@ -1,0 +1,12 @@
+日序 · 双语句库的拓展例句
+
+来源为 Tatoeba 社区英汉对照例句，经 ManyThings 整理。
+https://www.manythings.org/anki/
+https://tatoeba.org/en/terms_of_use
+
+例句采用 Creative Commons Attribution 2.0 France（CC BY 2.0 FR）许可。
+https://creativecommons.org/licenses/by/2.0/fr/
+
+英文及中文作者、原句编号与网页链接可在每条练习的对照区查阅。随包的《拓展例句署名.tsv》同时列出语音序号与位置。音频为本地合成，没有使用原作者的声音。
+
+日序对文本作了长度和内容筛选、去重、句型及难度分组，部分中文使用 OpenCC 转换为简体，已在相应条目中注明。社区例句仅供语言练习，可能有口语、地区差异或翻译偏差。

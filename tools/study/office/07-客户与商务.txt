@@ -1,0 +1,110 @@
+# 第一次了解客户业务|客户经理/客户|先听客户描述现状，避免急着推荐产品。
+Could you tell me how you handle returns today?|能介绍一下你们现在怎么处理退货吗？
+Customers email us, and we log each request by hand.|顾客给我们发邮件，我们手动登记每个请求。|by hand 手动
+Which part takes the most time?|哪一环节最耗时？
+Finding the original order and checking the delivery date.|查找原订单和核对送达日期。
+How often do customers have to contact you again?|顾客需要再次联系你们的情况多吗？
+Quite often, especially when a refund is delayed.|挺多的，尤其是退款延迟时。
+What would a better experience look like for them?|对顾客来说，怎样才算体验更好？
+They'd know exactly when to expect their money back.|他们会清楚知道什么时候能拿回钱。|get money back 拿回款项
+Let's use that as the starting point for the demo.|那就以此作为演示的切入点吧。|starting point 出发点
+I'd like our service team to join that discussion.|我希望客服团队能参加这次讨论。
+# 演示产品之前|销售顾问/客户|调整演示顺序，先展示对方最关心的流程。
+We've set aside half an hour for the demo.|我们给这次演示预留了半小时。
+Could you skip the company introduction?|公司介绍可以跳过吗？
+Of course. Which feature should I show you first?|当然。你想让我先演示哪个功能？
+I'd like to see how a new user gets started.|我想看看新用户怎样开始使用。
+I'll use a sample account so we can start from scratch.|我会用一个示例账户，从头操作。|from scratch 从零开始
+Can we try adding a second team member?|我们可以试着添加第二个团队成员吗？
+Sure. Notice that I can choose what they can see.|可以。请看，我能选择对方可见的内容。
+Can those permissions be changed later?|这些权限以后可以调整吗？
+Yes, the account owner can change them at any time.|可以，账户所有者随时都能调整。
+That's the part I'd like my team to see.|这正是我想让团队看到的部分。
+# 解释报价明细|客户/客户经理|核对一次性费用、按月收费和报价有效期。
+Could we go through the quote line by line?|我们可以逐项看一下报价吗？|line by line 逐项
+Certainly. The first line is the setup fee.|当然，第一项是开通费用。|setup fee 初始设置费用
+Is that a one-time charge?|这是一次性收费吗？
+Yes, the monthly fee starts after setup is complete.|是，开通完成后才开始计月费。
+Does the monthly fee include training?|月费里包含培训吗？
+It includes one group session for up to ten people.|包含一次团体培训，最多十人。|up to 上限为
+How much would an additional session cost?|额外再办一次培训多少钱？
+I'll add that as an optional item in the quote.|我会在报价里把它列成可选项。
+How long is this quote valid for?|这份报价有效期多长？
+The prices are valid until the end of the month.|这些价格在本月底之前有效。
+# 客户要求降价|客户/销售代表|先了解预算差距，再用范围换取价格调整。
+Your price is higher than we expected.|你们的价格比我们预想的高。
+Which part is putting you over budget?|是哪一项让你们超出预算了？|over budget 超出预算
+The support package accounts for most of the difference.|主要的差额来自支持服务包。|account for 占某一部分
+Do you need weekend support from day one?|一开始就需要周末支持吗？|from day one 从一开始
+Probably not until our busy season in October.|大概要到十月旺季才需要。
+We could start with weekday coverage and expand it later.|可以先保留工作日服务，以后再增加。
+Would we have to sign a new agreement then?|到时候要重新签协议吗？
+Let me confirm the process with our contracts team.|我先和合同团队确认流程。
+Please send both options with the total annual cost.|请把两种方案都发过来，注明全年总费用。
+I'll include the assumptions behind each estimate.|我会说明每种估算基于哪些前提。|assumption 估算依据的假设条件
+# 处理重复扣费投诉|客户/客服|先确认事实，避免承诺尚未核实的退款。
+I think I was charged twice for the same order.|同一个订单我好像被扣了两次钱。|be charged twice 被重复收费
+I'm sorry for the trouble. Let me check the order history.|给你添麻烦了，我来查一下订单记录。
+Both charges appeared on my statement yesterday.|两笔扣款昨天都出现在账单上。
+I can see one completed payment on our side.|我们这边能看到一笔已完成的支付。
+Could the second one still be pending?|第二笔有没有可能还在处理中？|pending 等待处理
+That's possible, but I'd like to verify it first.|有可能，不过我想先核实一下。
+When should I expect an update?|我什么时候能收到进展消息？
+I'll contact our payments team and get back to you today.|我去联系支付团队，今天给你回复。
+Could you give me a reference number?|能给我一个查询编号吗？|reference number 查询编号
+Yes, I'll include it in the confirmation email.|可以，我会把它写在确认邮件里。
+# 申请延长试用期|客户/客户经理|说明剩余测试内容并争取额外时间。
+Could we extend our trial by another week?|试用期能再延长一周吗？|extend by 延长多长时间
+What would you like to test during that time?|这段时间你们想测试什么？
+We haven't tried the team permissions yet.|我们还没试过团队权限功能。
+Is there a particular setup you'd like to check?|有没有什么配置是你们特别想验证的？
+We want guests to see only the files we share.|我们希望访客只能看到分享给他们的文件。
+I can arrange a short session with our support team.|我可以安排一次简短的技术支持会议。
+That would help. Could we do it on Tuesday?|那就帮大忙了，周二可以吗？
+Tuesday works. I'll extend the trial through Friday.|周二可以。我会把试用期延到周五结束。|through Friday 包含周五在内
+Will our existing work be saved?|我们已有的工作会保留下来吗？
+Yes, everything in your account will stay in place.|会的，你们账户里的东西都会保留。|stay in place 保持原状
+# 货物到达时损坏|采购方/供应商|留存证据并商量补发。
+Three of the boxes arrived with crushed corners.|有三个箱子送到时箱角被压扁了。|crushed 被压坏的
+Were the items inside damaged too?|里面的东西也损坏了吗？
+Two units have cracked screens.|有两台设备的屏幕裂了。
+Could you send us photos of the screens and packaging?|能把屏幕和包装的照片发给我们吗？
+I can include the serial numbers as well.|我也可以附上序列号。|serial number 序列号
+That would speed up the replacement process.|那样补发会快些。
+Do we have to return the damaged units first?|我们得先寄回损坏的设备吗？
+No, we'll arrange a pickup at our expense.|不用，我们会安排上门取件并承担费用。|at our expense 由我们承担费用
+Could you ship the replacements separately from our next order?|能把补发的货和下一笔订单分开发吗？
+Of course. I'll mark this shipment as urgent.|当然，我会把这批货标记为加急。
+# 对账时发现差额|客户财务/业务代表|核实发票与采购单之间的差额。
+Your invoice is higher than our purchase order.|你方发票金额比我们的采购单更高。|purchase order 采购单
+Let's compare the line items together.|咱们一起逐项对一下吧。|line item 单列的一项费用
+The quantities match, but there's a service fee.|数量一致，但多了一项服务费。
+That charge is for the weekend installation.|那是周末安装的费用。
+Our agreement says installation is included.|我们签的协议里写着包含安装费。
+You're right. The weekend exception was removed.|是的，周末另计费的条款已经删掉了。
+Can you issue a revised invoice today?|今天能出一张更正后的发票吗？|revised 修改后的
+I'll ask our billing team to correct it now.|我现在就请结算团队更正。
+Please reference the original number so we can match them.|请注明原来的编号，方便我们对应。
+I'll make sure both numbers appear on the document.|我会确认文件上两个编号都有。
+# 跟进即将到期的合同|客户经理/采购方|分清续约意向和内部批准流程。
+Your contract comes up for renewal next month.|你们的合同下个月就要续签了。|come up for renewal 即将到期续签
+We're still reviewing our needs for next year.|我们还在梳理明年的需求。
+Would a breakdown of your current services help?|提供一份当前服务的明细会有帮助吗？
+Yes, especially if it shows which features cost extra.|会的，尤其是能标出哪些功能额外收费的话。
+Are you considering a shorter term this time?|这次你们在考虑缩短合同期限吗？
+Possibly. Our budget is approved every six months.|有可能，我们的预算每半年批一次。
+I'll include both annual and monthly options.|我会把年付和月付两种选择都列上。|annual 每年的
+Could we see the cancellation terms for each option?|能看看每种方案的解约条款吗？|cancellation terms 解约条款
+I'll put those next to the prices for comparison.|我会把条款放在价格旁边，方便比较。
+We'll discuss the options internally and reply next week.|我们内部商量一下，下周回复。
+# 礼貌结束没有结果的洽谈|客户/销售|说明这次不采购并约定后续联系边界。
+We've decided to stay with our current provider.|我们决定继续用现在的供应商。|stay with 继续使用
+Thanks for letting me know. May I ask why?|谢谢你告诉我，方便说说原因吗？
+The timing is difficult for a major switch.|现在不太适合做这么大的调整。
+Was there anything missing from our proposal?|我们的方案有什么欠缺吗？
+The proposal was clear. We just lack the staff right now.|方案写得很清楚，只是我们现在人手不足。
+Would you mind if I checked in again this summer?|你介意我今年夏天再联系一下吗？|check in 跟进近况
+One email in June would be fine.|六月发一封邮件过来就好。
+I'll make a note of that and close the request.|我会记下来，先把这次需求关掉。|make a note of 记下
+Thank you for all the time you spent with us.|谢谢你为我们投入这么多时间。
+It was a pleasure learning about your business.|很高兴有机会了解你们的业务。

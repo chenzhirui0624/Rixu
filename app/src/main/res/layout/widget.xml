@@ -1,0 +1,82 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/wAll" android:background="@drawable/widget_bg"
+    android:orientation="vertical" android:paddingHorizontal="13dp" android:paddingVertical="7dp"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:id="@+id/wTop" android:layout_width="match_parent" android:layout_height="38dp"
+        android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView android:id="@+id/wDay" android:ellipsize="end" android:text="@string/widget_today" android:textSize="17sp" android:textStyle="bold"
+            android:textColor="@color/widgetInk" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:maxLines="1"/>
+        <TextView android:id="@+id/wCount" android:text="@string/widget_count" android:textSize="12sp" android:layout_marginStart="8dp"
+            android:textColor="@color/widgetSub" android:layout_width="wrap_content" android:maxWidth="68dp" android:layout_marginEnd="5dp" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="1"/>
+        <ImageView android:id="@+id/wCat" android:src="@drawable/cat" android:layout_width="54dp" android:layout_height="34dp" android:contentDescription="@string/widget_home"/>
+        <ImageButton android:id="@+id/wSpeak" android:src="@drawable/ic_mic" android:background="@android:color/transparent"
+            android:layout_width="37dp" android:layout_height="37dp" android:contentDescription="@string/widget_speak"
+            android:tint="@color/widgetLeaf" android:visibility="gone"/>
+        <ImageButton android:id="@+id/wAdd" android:src="@drawable/ic_plus" android:background="@android:color/transparent"
+            android:layout_width="37dp" android:layout_height="37dp" android:contentDescription="@string/widget_new" android:tint="@color/widgetLeaf"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/widgetRule"/>
+    <LinearLayout android:id="@+id/wItems" android:orientation="vertical" android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:id="@+id/wRow0" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical" android:orientation="horizontal">
+            <ImageButton android:id="@+id/wCheck0" android:src="@drawable/ic_square_rounded" android:background="@android:color/transparent"
+                android:layout_width="33dp" android:layout_height="match_parent" android:contentDescription="@string/widget_check" android:tint="@color/widgetLeaf" android:scaleType="fitCenter" android:padding="5dp"/>
+            <TextView android:id="@+id/wName0" android:text="@string/widget_list" android:layout_marginStart="4dp" android:textSize="14sp" android:textColor="@color/widgetInk"
+                android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center_vertical" android:ellipsize="end" android:maxLines="1"/>
+            <TextView android:id="@+id/wTime0" android:textSize="13sp" android:textColor="@color/widgetHot" android:layout_marginStart="4dp"
+                android:layout_width="wrap_content" android:layout_height="match_parent" android:gravity="center_vertical" android:maxLines="1"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/wRow1" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical" android:orientation="horizontal">
+            <ImageButton android:id="@+id/wCheck1" android:src="@drawable/ic_square_rounded" android:background="@android:color/transparent"
+                android:layout_width="33dp" android:layout_height="match_parent" android:contentDescription="@string/widget_check" android:tint="@color/widgetLeaf" android:scaleType="fitCenter" android:padding="5dp"/>
+            <TextView android:id="@+id/wName1" android:text="@string/widget_next" android:layout_marginStart="4dp" android:textSize="14sp" android:textColor="@color/widgetInk"
+                android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center_vertical" android:ellipsize="end" android:maxLines="1"/>
+            <TextView android:id="@+id/wTime1" android:textSize="13sp" android:textColor="@color/widgetHot" android:layout_marginStart="4dp"
+                android:layout_width="wrap_content" android:layout_height="match_parent" android:gravity="center_vertical" android:maxLines="1"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/wRow2" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical" android:orientation="horizontal">
+            <ImageButton android:id="@+id/wCheck2" android:src="@drawable/ic_square_rounded" android:background="@android:color/transparent"
+                android:layout_width="33dp" android:layout_height="match_parent" android:contentDescription="@string/widget_check" android:tint="@color/widgetLeaf" android:scaleType="fitCenter" android:padding="5dp"/>
+            <TextView android:id="@+id/wName2" android:text="@string/widget_free" android:layout_marginStart="4dp" android:textSize="14sp" android:textColor="@color/widgetInk"
+                android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center_vertical" android:ellipsize="end" android:maxLines="1"/>
+            <TextView android:id="@+id/wTime2" android:textSize="13sp" android:textColor="@color/widgetHot" android:layout_marginStart="4dp"
+                android:layout_width="wrap_content" android:layout_height="match_parent" android:gravity="center_vertical" android:maxLines="1"/>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/wPhrase" android:orientation="vertical" android:gravity="center_vertical"
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone"
+        android:paddingHorizontal="12dp" android:paddingVertical="7dp" android:layout_marginBottom="5dp">
+        <TextView android:id="@+id/wEnglish" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:ellipsize="end" android:maxLines="1" android:textStyle="bold" android:textSize="16sp" android:textColor="@color/widgetInk"/>
+        <TextView android:id="@+id/wMeaning" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="3dp" android:ellipsize="end" android:maxLines="2" android:textSize="13sp" android:textColor="@color/widgetSub"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/wLearn" android:background="@drawable/widget_wash" android:paddingHorizontal="8dp" android:layout_width="match_parent" android:layout_height="38dp" android:gravity="center_vertical" android:orientation="horizontal">
+        <ImageView android:layout_width="23dp" android:layout_height="20dp" android:layout_marginEnd="6dp" android:layout_marginStart="4dp" android:src="@drawable/ic_headphones" android:tint="@color/widgetLeaf" android:contentDescription="@string/widget_english"/>
+        <TextView android:id="@+id/wTitle" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+            android:text="@string/widget_listen" android:textColor="@color/widgetLeaf" android:textSize="13sp" android:maxLines="1" android:ellipsize="end"/>
+        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_player_play" android:tint="@color/widgetLeaf" android:contentDescription="@string/widget_play"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/wQuick" android:layout_width="match_parent" android:layout_height="47dp" android:orientation="horizontal" android:visibility="gone" android:paddingTop="4dp">
+        <LinearLayout android:id="@+id/wMeal" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="match_parent" android:orientation="horizontal" android:gravity="center">
+            <ImageView android:layout_width="18dp" android:layout_height="18dp" android:layout_marginEnd="5dp"
+                android:src="@drawable/ic_bowl_chopsticks" android:tint="@color/widgetLeaf" android:contentDescription="@null"/>
+            <TextView android:text="@string/widget_eat" android:textColor="@color/widgetInk" android:textSize="13sp" android:maxLines="1"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/wJournal" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="match_parent" android:orientation="horizontal" android:gravity="center">
+            <ImageView android:layout_width="18dp" android:layout_height="18dp" android:layout_marginEnd="5dp"
+                android:src="@drawable/ic_pencil" android:tint="@color/widgetLeaf" android:contentDescription="@null"/>
+            <TextView android:text="@string/widget_journal" android:textColor="@color/widgetInk" android:textSize="13sp" android:maxLines="1"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/wFocus" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="match_parent" android:orientation="horizontal" android:gravity="center">
+            <ImageView android:layout_width="18dp" android:layout_height="18dp" android:layout_marginEnd="5dp"
+                android:src="@drawable/ic_focus_2" android:tint="@color/widgetLeaf" android:contentDescription="@null"/>
+            <TextView android:text="@string/widget_focus" android:textColor="@color/widgetInk" android:textSize="13sp" android:maxLines="1"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

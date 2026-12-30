@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Rixu" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">@color/widgetPage</item>
+        <item name="android:colorAccent">#C6D1A7</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
